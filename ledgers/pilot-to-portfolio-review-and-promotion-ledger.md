@@ -28,7 +28,7 @@ The Best Ideas Ledger owns accepted fundamental ideas and their enduring value; 
 
 ## User Agreements (UAs)
 
-**Status as of 2026-11-30:** First Pilot-to-Portfolio topic. Pilot refinement complete; discovery substantially complete; promotion underway. The two Design README documentation checkpoints are committed and pushed; remaining integration and new-project verification are outstanding.
+**Status as of 2026-11-30:** First Pilot-to-Portfolio topic. Pilot refinement, discovery and promotion complete for the current Windows development environment. The transferred Git enforcement was verified in a disposable representative project; agent consultation and other-platform execution limits are recorded below.
 
 ### 1. Perfect the pilot — complete
 
@@ -38,7 +38,7 @@ The Best Ideas Ledger owns accepted fundamental ideas and their enduring value; 
 
 **Completion evidence:** The former D-121 reconciliation was reported completed and its Deferred Work entry deleted. The current AutoHotkey `design/README.md` → `User Agreements` and `document-standards/design-intended-behavior-document-standard.md` contain the resulting conventions and lifecycle protections. CBI-014 was accepted as BI-014 in AI Production Studio; the AutoHotkey candidate ledger retains the promotion reference. The accepted concept is already recorded; the detailed system is being promoted through stage 3.
 
-### 2. Discover the completed system — substantially complete
+### 2. Discover the completed system — complete for the selected transfer
 
 Claude and Codex independently examined the current UA lifecycle and reported the following coverage on 2026-11-30. These are source-inspection findings, not a fresh execution of every check.
 
@@ -54,53 +54,26 @@ Claude and Codex independently examined the current UA lifecycle and reported th
 | AI Production Studio Foundations, Best Ideas Ledger, implementation rules, Scope and Purpose, and related architecture | Concept, rationale, current authority routing and shared-versus-local ownership wording examined. |
 | Project Template tracked files, README, setup guidance, behavior documents and agent instructions | At initial discovery, the template lacked UA rules, hook and standard; behavior filenames did not match the working UA owner paths, and Claude instructions lacked AutoHotkey's UA grounding section. Subsequent installation and remaining differences are recorded in stage 3. |
 
-**Subsequent discovery:** Codex source-checked the existing shell hook and its reusable reconciliation core, confirmed shell syntax, and found no need for new permanent PowerShell specifically for UA operation or verification. Claude examined the directly affected template and AI Production Studio documentation, naming, routing and permissions. Neither report establishes behavioral proof of the transferred hook.
+**Subsequent discovery:** Codex source-checked the existing shell hook and its reusable reconciliation core, confirmed shell syntax, and found no need for new permanent PowerShell specifically for UA operation or verification. Claude examined the directly affected template and AI Production Studio documentation, naming, routing and permissions. Behavioral proof of the transferred hook was subsequently established in stage 3.
 
 **Coverage limits:** Global Codex instructions and other product project repositories were not inspected in the bounded investigation. No general PowerShell suite, support-code architecture, Design reconciliation system or document-standard system was reviewed for promotion beyond its relationship to UAs.
 
-### 3. Promote and improve — underway
+### 3. Promote and improve — complete
 
-**Settled direction:** Preserve AutoHotkey's complete working local UA system. AI Production Studio `design/README.md` describes the reusable system and its responsibilities; Project Template `design/README.md` supplies the complete project-local UA guidelines, with the new project's number and owner names to be established during setup. Future projects inherit starting instructions and mechanisms and own their subsequent revisions. No ongoing script dependency on AutoHotkey, AI Production Studio or another project is intended. Promotion may improve the system where evidence supports a worthwhile change; no redesign of settled UA conventions is required.
+**Settled direction:** AutoHotkey retains its complete local UA system. AI Production Studio describes the reusable system; Project Template supplies independently owned starting guidelines and mechanisms. The new project initializes its repository number, inherits the `project` owner name, and establishes a journey owner when its first UA is created. No individual AutoHotkey agreements or ongoing cross-repository script dependencies are inherited.
 
-**Reviewed transfer scope and current disposition:**
-
-| Destination / component | Current disposition |
+| Destination / component | Completed transfer |
 | --- | --- |
-| AI Production Studio Design README, Foundations and BI-014 | Design README installed and pushed (`9d52e92`). Foundations replacement wording accepted and source-reviewed; install with or after template mechanism integration. BI-014 remains accurate and unchanged. |
-| Project Template Design README | Installed and pushed (`0eb92d9`); complete UA conventions compared against the pilot with only repository-number placeholder and owner-map adaptations. No inherited individual agreements. |
-| Project Template behavior files and setup guidance | Align the existing project behavior file with the canonical Intended Behavior path, respect the deliberate deletion of the obsolete sample journey behavior file, and reconcile navigation and setup. Repository-number initialization and hook enablement remain pending. |
-| Project Template `CLAUDE.md` and reading routes | Carry forward existing early Design/UA grounding and establish usable discovery paths without changing any `AGENTS.md`. Pending. |
-| Project Template `.githooks/commit-msg` and relevant validation | Preserve the existing shell parser and connected Design reconciliation and UA enforcement, including applicable code-only commits. Use direct project-local behavior-path configuration rather than a new framework. Exact transferable script and verification remain pending. |
-| PowerShell runners and checks | Source review found no new permanent PowerShell necessary for UA operation or verification. Retain AutoHotkey checks; prove the transferred hook through bounded disposable Git commits. Broader PowerShell organization remains outside scope. |
-| Intended Behavior document standard | Preserve the established UA consultation, authority and verified-reconciliation protections during the separate D-122 promotion. Do not install or redesign the entire standard during UA transfer. The project-local UA README and Claude grounding are the selected interim consultation route; do not add redundant temporary pointer lines. |
-| AutoHotkey | Retain all working UA rules, agreements, instructions and checks; promotion alone is not grounds for removal. |
+| AI Production Studio Design README and Foundations | Description installed (`9d52e92`); Foundations UA routing reconciled (`89095c9`). BI-014 and its originating CBI pointer remain accurate and unchanged. |
+| Project Template Design README | Complete pilot UA conventions installed (`0eb92d9`), with repository-number placeholder and initial project owner mapping; permanent per-clone activation and production-path instructions added in `7c893ee`. |
+| Project Template setup and navigation | `getting-started.md`, root README and `journey-agent-code-map.md` reconciled; project behavior file moved to `design/project/design-intended-behavior.md`; protected sample journey Scope and Purpose reference corrected. The obsolete journey behavior file was deliberately deleted, not recreated. The promotion criteria permit evidence-supported agent-specific instructions. |
+| Project Template `CLAUDE.md` | Exact pilot Claude-only Design/UA grounding installed, preserving `@AGENTS.md` first. No `AGENTS.md` change. |
+| Project Template `.githooks/commit-msg` | Source-compared 180-line shell hook installed (`7c893ee`); SHA-256 `06b4e1d3d926150e23d05e0211df6daa9a888eadfeaeb1e7f712517a162e3462`. Preserves separate Design and UA records, applicable code-only triggers, Intended Behavior owner checks and Deferred Work entry-removal detection. Project-specific behavior paths are configured directly in the hook; no new framework or permanent PowerShell. |
+| Intended Behavior standard | Existing UA consultation, authority and preservation requirements remain in the pilot and are to be carried forward during D-122. No interim standard or redundant pointer lines were added. |
+| AutoHotkey | Existing UA guidelines, individual agreements, instructions, checks and mechanisms retained unchanged. |
 
-**Outstanding completion evidence:** Finalize the complete transfer and directly affected wording, resolve the commit-check dependency and agent discovery path, obtain applicable protected-file and ledger permissions, review the proposed changes and verify representative new-project operation (including hook configuration, applicable accepted/refused commits and agent consultation). Record actual installed destinations, relevant Git checkpoints and remaining proof limits here after completion.
+**Verification:** Claude reported 12 of 12 actual Git commit attempts passed in a disposable repository built from the installed template files, with Git for Windows and locally configured hook activation. The first Intended Behavior commit without a UA record was refused and accepted with a valid creation record; root-file commits required each record independently; a directory-file commit required both records and accepted a named-file Design record; a UA move refused an unstaged destination and accepted both owners staged; Deferred Work entry removal required both records; an unrelated README commit required neither. Refusals preserved HEAD and staged work; accepted commits retained the records. The fixture was removed. Installed wording and script hash were verified, shell syntax passed, and navigation was checked. The default `support-code/` trigger was not separately exercised. The hook provides structural enforcement, not proof of consent or semantic reconciliation.
 
-D-059 remains a separate end-of-project review and is not activated by this promotion. D-122 remains the broader document-standard review, not a reason to reopen settled UA substance. D-080 and D-123 retain their separate scopes; no `AGENTS.md` changes are authorized.
+**Proof boundaries:** Execution was verified on Windows only, not macOS or Linux. The Claude grounding instruction was installed and source-compared, not empirically tested in a fresh agent session. Equivalent early Codex consultation remains unestablished; broader instruction-delivery assessment remains with D-080. No broader PowerShell, code-map, Deferred Work or document-standard system was promoted by this topic.
 
-### Working Considerations
-
-#### Settled Decisions
-
-- Fundamental review for functionality, elegance, simplicity, reliability and maintainability occurs in the pilot; transfer the completed system as simply as possible. Promotion is complete when the new-project starting material and applicable AI Production Studio guidance are in place and the transferred functionality is verified.
-- Rename the inherited sample journey `handoff-code-map.md` to the established generic `journey-agent-code-map.md`; this is a naming correction, not the deferred code-map redesign. Respect the protected Scope and Purpose file's specific editing permission when correcting its reference.
-- The user's deletion of the outdated sample journey `design-behavior.md` was deliberate. Do not restore it merely to rename it; create its successor through actual journey work or the later document-standard promotion.
-- The user accepts the necessary transfer overhead, currently estimated as Moderate, but additions must still earn their place. Avoid unnecessary recovery, patches, new mechanisms and opportunistic edits.
-
-#### Open Questions
-
-- Exact reusable hook script, project-local trigger setup and minimum sufficient Git proof are being prepared. Equivalent early Codex UA consultation remains unestablished; preserve that limitation without reopening the separately deferred instruction-delivery system.
-
-#### Outstanding Considerations
-
-- Complete the accepted Project Template README promotion-criteria correction, behavior-file and code-map navigation, repository-number and hook setup, Claude grounding, and Foundations wording. Verify the installed system and reconcile the promotion record.
-- Preserve the UA-related routing, binding authority, individual agreement preservation and Design consequences during D-122; the current Intended Behavior standard and existing Deferred Work boundaries already preserve this dependency.
-- At the separate project-end review, reconcile AutoHotkey's project retrospective promotion gate (currently restricts promotion to agent-neutral practices) with the accepted template criteria so it cannot undo useful agent-specific instructions. D-059 remains the owner of that review; do not edit the retrospective now.
-- AI Production Studio's North Star and Anti-Drift contain wording inconsistent with the settled local-copy ownership principle. The user has reserved the protected Scope and Purpose document for a separate future review; do not revise it during UA promotion.
-
-#### Discovered Process Improvements
-
-- Discover the complete transferable system, including exact reusable code where practical, affected wording, dependencies, permissions and verification requirements, in the original discovery packet rather than requiring predictable follow-up investigations.
-- Use parallel specialization where it adds value, preserve required independent reviews, and distinguish transfer adaptations from unrelated cleanup.
-- Check whether originating-project promotion criteria could later reject or remove an approved transfer. Apply agreed improvements immediately rather than waiting for the promotion to finish. These process improvements have been incorporated into the human working charter (version 6); this ledger is not a second process rulebook.
+**Remaining matters outside this promotion:** D-059 retains the project-end evaluation, including reconciliation of the retrospective's agent-neutral-only promotion gate; D-085 retains Deferred Work promotion and its hook-path dependency; D-122 retains document-standard promotion and the starter-document decision; D-123 retains broader reference review, including the protected AI Production Studio Scope and Purpose contradiction when that document is separately reviewed. Continuing process improvements were incorporated into the human working charter (through version 8), including integrated lifecycle discovery, transfer-specific review and reliable delivery of scripts. No temporary Working Considerations remain for the completed topic.
