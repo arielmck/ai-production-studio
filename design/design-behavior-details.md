@@ -156,7 +156,7 @@ workflow.
 
 User Agreements record deliberate human/software tradeoffs: a person explicitly agrees to take responsibility for an action, refrain from one, handle an exceptional situation manually, or accept a defined limitation, and the related Design identifies the software responsibilities or design decisions this agreement changes. The UA records the human's informed choice, not a technical recipe or an agent's assumption.
 
-In the AutoHotkey pilot, `design/README.md` → `User Agreements` is the sole detailed authority for what qualifies, agreement wording, location, identification, individual approval and maintenance. Actual UAs live beside the applicable authoritative intended behavior. The current approved agreement binds that design until the user deliberately changes or withdraws it; it does not prohibit proposing a better approach.
+The reusable User Agreement system is described in AI Production Studio's `design/README.md` → `User Agreements`. Project Template provides the starting UA guidelines and supporting mechanisms for new projects. Each project owns its detailed UA conventions in its own `design/README.md` → `User Agreements`. Actual UAs live beside the applicable authoritative intended behavior. The current approved agreement binds that design until the user deliberately changes or withdraws it; it does not prohibit proposing a better approach.
 
 ### Project Proven Solutions Library
 
