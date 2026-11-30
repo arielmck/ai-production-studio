@@ -16,4 +16,4 @@ Project-specific Deferred Work and unreviewed Carryforward Best Ideas remain wit
 
 ## Pilot-to-Portfolio Review and Promotion Ledger
 
-`pilot-to-portfolio-review-and-promotion-ledger.md` records the coverage, decisions, results and evidence of deliberately selected Pilot-to-Portfolio reviews, from improving the pilot through discovery and promotion into AI Production Studio and Project Template.
+`pilot-to-portfolio-review-and-promotion-ledger.md` records the coverage, decisions, results and evidence of deliberately selected Pilot-to-Portfolio reviews, from improving the pilot through discovery and promotion into AI Production Studio and Project Template. Its temporary Working Considerations sections support active topics until completion.
