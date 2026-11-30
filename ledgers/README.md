@@ -13,3 +13,7 @@ This directory contains Studio-wide ledgers that preserve and develop valuable i
 `best-ideas-ledger.md` preserves our accepted Best Ideas and their value to the Production Studio, refined through experience across successive projects.
 
 Project-specific Deferred Work and unreviewed Carryforward Best Ideas remain with their respective projects.
+
+## Pilot-to-Portfolio Review and Promotion Ledger
+
+`pilot-to-portfolio-review-and-promotion-ledger.md` records the coverage, decisions, results and evidence of deliberately selected Pilot-to-Portfolio reviews, from improving the pilot through discovery and promotion into AI Production Studio and Project Template.
