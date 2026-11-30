@@ -22,5 +22,3 @@ Each is listed by its GitHub name and the local folder that holds it, because th
 Project-wide design documentation is located in `design/`. Studio-wide ledgers are located in `ledgers/`; its README identifies their respective responsibilities.
 
 Journey-specific documentation is located in `design/journeys/`.
-
-A coding agent beginning work on a journey should start with that journey's `handoff-code-map.md`.
