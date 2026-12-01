@@ -64,11 +64,10 @@ concepts are discussed together, use parallel forms so wording differences do
 not create false distinctions.
 
 For Project Proven Solutions Library record types, ordinary prose uses
-`KP`/`KP entry`, `INV`/`INV entry`, `TECH`/`TECH entry`, and `RECIPE`/`RECIPE entry`. If full words are
+`KP`/`KP entry`, `INV`/`INV entry`, and `TECH`/`TECH entry`. If full words are
 genuinely necessary, use only `Known Problems (KP)`, `Investigations (INV)`,
-`Techniques (TECH)`, or `Test Harness Recipes (RECIPE)`, with the acronym
-included every time. For singular grammar, use the acronym form such as `a KP`,
-`an INV`, `a TECH entry`, or `a RECIPE entry` rather than inventing a singular
+or `Techniques (TECH)`, with the acronym included every time. For singular grammar, use the acronym form such as `a KP`,
+`an INV`, or `a TECH entry` rather than inventing a singular
 spelled-out form.
 
 On the first use of the grouping concept within each section, write
@@ -160,132 +159,47 @@ The reusable User Agreement system is described in AI Production Studio's `desig
 
 ### Project Proven Solutions Library
 
-The Project Proven Solutions Library preserves **proven knowledge** so future
-work can discover and reuse what has already been learned instead of paying to
-rediscover it.
+The Project Proven Solutions Library preserves established knowledge that helps
+future coding agents make better decisions, avoid mistakes, reuse what works,
+and avoid unnecessary rediscovery. Future usefulness, not the history or cost
+of acquiring the knowledge, is the reason to preserve it.
 
-It is selective permanent knowledge, not a diary or an archive of every idea.
-Hypotheses, proposed causes, candidate solutions, and other unproved material
-stay outside permanent Library records until the applicable evidence gate is
-met.
+The Library is selective permanent knowledge, not a diary or an archive of every
+idea. Preserve evidence and its limits; hypotheses, proposed causes, candidate
+solutions and other unproved material remain outside permanent records.
+Firsthand human experience can provide observed evidence without establishing
+an unproved cause or a general guarantee.
 
-The Library is the parent Element for four kinds of permanent record:
-
-- **KP** — one recurring problem, its proven causes, and its Proven Solutions.
-- **INV** — one time-intensive investigation, with what it established and what
-  it ruled out.
-- **TECH** — one proven, reusable method.
-- **RECIPE** — one proven temporary verification setup, preserving its original purpose, complete success criteria, observed proof, and adaptable reconstruction guidance.
-
-The current detailed owner is
-`1AutoHotkey/project-proven-solutions-library/README.md` and the records governed
-by it. That owner defines record formats, admission thresholds, evidence rules,
-scope, routing, identifiers, and individual records. Foundations does not
-duplicate those mechanics.
+The Library is the parent Element for three kinds of permanent record.
+Project Template provides the starting Library README. Each project owns its
+inherited `project-proven-solutions-library/README.md` and the records governed
+by it. That README is the governing standard for admission, evidence, format,
+identifiers, scope, routing and lifecycle. Foundations does not duplicate those
+rules. Preserve Studio-wide knowledge where future projects can discover and
+use it; do not assume a project's local operating rules govern another project.
 
 ### KP
 
-A KP preserves one observed or evidence-established problem so future work can
-recognize it and route back to proven knowledge. A new KP requires `repeated`:
-the problem has recurred, and a reliably reproduced recurrence of the same
-problem counts as recurrence.
-
-Prefer the human experience of the problem as the recognition key when
-practical. A recurring technical or internal problem is also valid. Name the
-problem from what was observed or established, not from a suspected cause.
-
-An agent may independently propose a KP after observing recurrence or reliable
-reproduction. It does not wait for Ariel to notice the pattern first.
-
-When an evidence-established technical state is merely the proven cause of a
-problem an existing KP already represents, keep it there as a Cause Case. Give
-that state its own KP only when the state itself is the recurring problem future
-work will recognize and search for.
-
-One problem may have more than one proven cause, and one cause may have more
-than one Proven Solution. A KP can also preserve approaches the evidence
-actually ruled out and Proven Solutions later superseded, because that evidence
-can prevent expensive repetition. An approach that was merely considered,
-dropped, or never proved does not become a failed approach in the permanent
-record.
-
-`time_intensive` may additionally be recorded when it is true, but it never
-substitutes for `repeated`.
-
-For agents: begin from the observed problem and its evidence fingerprint, then
-reuse the matching proven knowledge rather than assuming that similar symptoms
-must have the same cause.
+A KP preserves a recurring problem, its proven causes and its Proven Solutions
+so future agents can recognize the problem and recover using matching evidence,
+not merely similar symptoms.
 
 ### INV
 
-An INV preserves a materially time-intensive investigation so future work does
-not pay the same discovery cost again: what the evidence established, what it
-ruled out, relevant alternatives, provider or tool behavior, successful
-approaches, approaches the evidence disproved, and the limits of what was
-actually proved.
-
-A new INV requires `time_intensive`. Ariel explicitly asking for an INV is
-itself sufficient to establish that gate, and no agent re-measures or
-re-qualifies it. An agent may also establish the gate independently; reaching at
-least twice the applicable Fast Track target, or one hour where no target
-exists, is one sufficient trigger rather than the exclusive definition.
-
-`repeated` may additionally be recorded when it is true, but it never
-substitutes for `time_intensive`.
-
-An INV does not have to end with one winning solution. Its value may be the
-durable understanding of several conditions or workable choices and the
-boundaries between them.
-
-For agents: preserve established findings and their limits. Do not turn an
-investigated possibility into a proven fact.
+An INV preserves established findings, observations and investigative knowledge
+that help future agents understand a question, decide, act, avoid a mistake or
+reuse a method. Ariel may designate knowledge from her own investigations or
+experience. An INV need not establish a winning solution; the value may be in
+what was established or ruled out, how it was established, and where the
+evidence stops. Investigation effort and history are not reasons by themselves
+to preserve knowledge.
 
 ### TECH
 
-A TECH entry preserves a proven, materially valuable way of working so that
-useful knowledge is discoverable and reusable instead of having to be
-rediscovered. One TECH entry represents one independently reusable method, which
-may contain several rules or steps when they work together as that method. One
-research question or INV may establish several TECH entries, and separate
-methods are not combined merely because they were discovered together.
-
-A TECH entry may originate in and currently apply to only one project. It is
-admitted when the method is proven, materially valuable, has credible potential
-for future reuse or adaptation, and is worth preserving because rediscovering it
-would be expensive. All four must hold. One successful outcome is not enough.
-
-The TECH entry itself stays concise: state the Rule, When it applies, Evidence,
-and Where the proof stops. When the durable reusable knowledge is larger than
-those four parts, Evidence points to the KP, INV, or other durable owner that
-preserves the fuller evidence, conditions, approaches the evidence ruled out,
-provider or tool findings, boundaries, and other established information needed
-for future reuse.
-
-Harvest and organize the proven knowledge so future work can discover it,
-understand it, and evaluate whether and how it can be reused or adapted. Do not
-limit the durable harvest to only what the current project can use within its
-current scope. The current project may expand, and future projects may benefit
-from proven knowledge that is not useful today.
-
-A project-specific instruction is not automatically a TECH entry. It must clear
-the TECH admission bar and contain durable knowledge worth preserving for future
-discovery and possible reuse rather than merely describing how the current
-project happens to operate.
-
-Hypotheses, proposed explanations, and other unproved material do not belong in
-a TECH entry or its permanent supporting records.
-
-For agents: make the TECH entry easy to discover and reuse without duplicating
-the full evidence story. Preserve the complete durable proven knowledge in the
-appropriate permanent owner and make the TECH entry lead future agents to it.
-
-### RECIPE
-
-A RECIPE preserves a proven temporary test harness after its executable scaffolding is removed, so future work can recover useful verification without maintaining an obsolete framework. It preserves the original problem, complete success criteria, and the exact boundaries of what was and was not proved—not just test construction steps.
-
-A future agent independently establishes today's problem and success criteria, reconciles each with the historical baseline, and obtains approval for changes before freezing the current requirements. Changing code, tools, providers, and agent capabilities may justify a simpler or different test. The chosen proof must still cover every frozen requirement before implementation and again before success is claimed; requirements must not quietly shrink to fit the solution.
-
-A RECIPE requires valuable proof from an actually run reference harness, checked against the independently established original purpose and requirements; gaps remain explicitly unproven. A proposed harness or an unverified reconstruction stays in active work. The Library README owns the schema, admission, detailed sections, and verification rules; Studio Foundations does not duplicate them.
+A TECH entry preserves a proven, materially valuable, independently reusable
+way of working so future agents can discover it and assess its applicability.
+It leads to the fuller evidence when that evidence belongs in another durable
+owner. A research question or INV may establish several distinct useful methods.
 
 ### TMP — Temporary Working Document
 
