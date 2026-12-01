@@ -36,7 +36,7 @@ The Best Ideas Ledger owns accepted fundamental ideas and their enduring value; 
 
 **Reviewed and refined:** Qualification, individual approval, first-person wording, scope and exceptions, location and identifiers, the distinction between human agreements and software Design consequences, preservation, maintenance, movement, renumbering and commit reconciliation. Existing AutoHotkey agreements and their governing Design were reconciled with the Design README and Intended Behavior standard. Mandatory UA categories and the separate `Design consequence` field were eliminated; software consequences remain in the applicable behavior Design.
 
-**Completion evidence:** The former D-121 reconciliation was reported completed and its Deferred Work entry deleted. The current AutoHotkey `design/README.md` → `User Agreements` and `document-standards/design-intended-behavior-document-standard.md` contain the resulting conventions and lifecycle protections. CBI-014 was accepted as BI-014 in AI Production Studio; the AutoHotkey candidate ledger retains the promotion reference. The accepted concept is already recorded; the detailed system is being promoted through stage 3.
+**Completion evidence:** The former D-121 reconciliation was reported completed and its Deferred Work entry deleted. The current AutoHotkey `design/README.md` → `User Agreements` and `document-standards/design-intended-behavior-document-standard.md` contain the resulting conventions and lifecycle protections. CBI-014 was accepted as BI-014 in AI Production Studio; the AutoHotkey candidate ledger retains the promotion reference. The accepted concept is already recorded; the detailed system has been promoted through stage 3.
 
 ### 2. Discover the completed system — complete for the selected transfer
 
@@ -79,3 +79,29 @@ The final independent completeness review identified a missing verification requ
 **Proof boundaries:** Execution was verified on Windows only, not macOS or Linux. The Claude grounding instruction was installed and source-compared, not empirically tested in a fresh agent session. Equivalent early Codex consultation remains unestablished; broader instruction-delivery assessment remains with D-080. No broader PowerShell, code-map, Deferred Work or document-standard system was promoted by this topic.
 
 **Remaining matters outside this promotion:** D-059 retains the project-end evaluation, including reconciliation of the retrospective's agent-neutral-only promotion gate; D-085 retains Deferred Work promotion and its hook-path dependency; D-122 retains document-standard promotion and the starter-document decision; D-123 retains broader reference review, including the protected AI Production Studio Scope and Purpose contradiction when that document is separately reviewed. Continuing process improvements were incorporated into the human working charter (through version 8), including integrated lifecycle discovery, transfer-specific review and reliable delivery of scripts. No temporary Working Considerations remain for the completed topic.
+
+## Document Standards
+
+**Status:** Pilot refinement underway under D-122. Portfolio promotion has not begun.
+
+### 1. Perfect the pilot — underway
+
+**Purpose:** Establish a coherent, useful document-standard system that helps coding agents develop and maintain excellent software while preserving valuable knowledge and minimizing unnecessary documentation administration.
+
+**Completed:** Scope and Purpose and Intended Behavior standards have been revised and installed. The five Scope and Purpose documents have been reconciled. The established UA protections remain unchanged.
+
+**Underway:** Technology and Environment reconciliation, adoption of the revised Intended Behavior standard in existing documents, and assessment of remaining standards.
+
+### 2. Discover the completed system — not complete
+
+Complete the integrated discovery of the resulting document-standard system after pilot refinement. Reuse established D-103 and D-122 evidence rather than repeating completed investigations.
+
+### 3. Promote and improve — not started
+
+**Settled destination:** After D-122 is complete, the user intends to promote the document-standards folder into AI Production Studio and Project Template.
+
+Preserve the established UA protections and adapt project-specific content appropriately.
+
+Document Standards and Document Anti-Drift are carryforward candidates for deliberate Best Ideas acceptance during promotion.
+
+Actual promotion requires separate authorization.
