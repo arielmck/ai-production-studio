@@ -134,8 +134,8 @@ focused, deliberate consideration.
 
 Even a discovered violation of this standard does not independently authorize
 editing the file; report the issue instead. An authorized edit must still
-follow this standard's exact structure, content restrictions, and ChatGPT
-Project Source synchronization rule. An updated standard does not authorize
+follow this standard's exact structure and content restrictions.
+An updated standard does not authorize
 changes to existing files or removal of unique information. Existing Document
 Anti-Drift copies remain protected; install the updated prescribed wording
 only when the user expressly authorizes that change to the specific file.
@@ -179,17 +179,6 @@ standard explicitly in a nearby comment rather than referring generically to a
 ```text
 Scope-and-Purpose paths follow document-standards/design-scope-and-purpose-document-standard.md; update this lookup if that standard changes.
 ```
-
-## ChatGPT Project Source Synchronization
-
-Whenever any project-level or journey-level Scope and Purpose document changes,
-the report that finishes that change explicitly tells Ariel that the ChatGPT
-Project source copies need refreshing. When the project has more than one Scope
-and Purpose document, it tells her to refresh the ChatGPT Project sources from
-the current repository versions of all of that project's Scope and Purpose
-documents, so the repository and the source set stay synchronized.
-
-Ariel performs the upload manually. Do not build synchronization automation.
 
 ## Writing Rules
 

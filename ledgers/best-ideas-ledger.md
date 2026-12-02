@@ -54,7 +54,7 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 ### BI-002 — Establish stable Scope and Purpose documents early
 
-**Idea:** Establish short, human-readable Scope and Purpose documents for the project and its journeys early enough to guide subsequent Design. A stable purpose, North Star and Agent Anti-Drift give humans and agents a clear basis for judging what belongs and what would be drift. Formalize them deliberately from the governing standard rather than treating a preliminary skeleton as approved intent. Keep the repository authoritative and refresh the complete applicable ChatGPT Project Source set when a Scope and Purpose document changes.
+**Idea:** Establish short, human-readable Scope and Purpose documents for the project and its journeys early enough to guide subsequent Design. A stable purpose, North Star and Agent Anti-Drift give humans and agents a clear basis for judging what belongs and what would be drift. Formalize them deliberately from the governing standard rather than treating a preliminary skeleton as approved intent. Keep the repository authoritative; retrieve its current documents directly when accessible rather than maintaining duplicate ChatGPT Project Source copies.
 
 **Value:** Stable intent helps successive conversations and agents avoid repeatedly rediscovering the mission or drifting into adjacent responsibilities. It provides durable direction without freezing implementation choices.
 
