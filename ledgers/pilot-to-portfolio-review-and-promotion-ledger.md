@@ -2,7 +2,7 @@
 
 ## Document Anti-Drift
 
-This ledger records the coverage, decisions, results and evidence of deliberately selected Pilot-to-Portfolio reviews, from improving the AutoHotkey pilot through discovery and promotion into AI Production Studio and Project Template, and provides a temporary Working Considerations space for active topics. It does not own operative guidelines, individual User Agreements, technical implementation instructions, or the broader project-end retrospective; keep those with their respective authoritative owners. Preserve established review coverage and verified results, distinguish proposals and outstanding work from completed promotion, and update entries through authorized work on the applicable topic.
+This ledger records the coverage, decisions, results and evidence of deliberately selected Pilot-to-Portfolio reviews, from improving the AutoHotkey pilot through discovery and promotion into AI Production Studio and Project Template, and provides a temporary Working Considerations space for active topics and clearly provisional component-specific brainstorming for later integrated Studio design. It does not own operative guidelines, individual User Agreements, technical implementation instructions, or the broader project-end retrospective; keep those with their respective authoritative owners. Preserve established review coverage and verified results, distinguish proposals and outstanding work from completed promotion, and update entries through authorized work on the applicable topic.
 
 ## Purpose
 
@@ -15,6 +15,8 @@ Record each deliberately selected topic under the following three stages, with a
 1. **Perfect the pilot:** Record the original purpose, reviewed scope, significant improvements, settled decisions and evidence that the pilot work is complete.
 2. **Discover the completed system:** Record the lifecycle, relevant owners, agent consultation paths, mechanisms, checks, dependencies and limits established through source investigation. Distinguish what was actually examined from what remains unverified or outside scope.
 3. **Promote and improve:** Record approved destinations, project-local adaptations, worthwhile improvements, completed installations and verification, and any remaining scope or blockers. Preserve the working pilot unless a change independently earns its place there. Mark promotion complete only when the agreed result has been installed, verified and reconciled.
+
+During Pilot-to-Portfolio, use the topic records together as the inventory of completed building blocks for later integrated Studio and New Project design: what was promoted, where, why, evidence and limitations. A topic may retain a `BRAINSTORM — Later integrated new-project design` section with promising ideas, current intentions, alternatives and questions for later reconsideration. These are provisional thinking at that point in the pilot, not fixed decisions, operative rules, a final or exhaustive checklist, or authorization to implement. Use the existing topic records, not a second checklist or ledger. The Deferred Work entry for the later integrated design points to these records and owns the postponed work. At that later review reconsider the ideas against current evidence and the entire system, preserve approved decisions in their owners and retire superseded brainstorming.
 
 Each active topic may contain a temporary `Working Considerations` section after its three stages. This is a flexible working space for important thoughts that emerge during pilot refinement, discovery and promotion.
 
@@ -82,26 +84,60 @@ The final independent completeness review identified a missing verification requ
 
 ## Document Standards
 
-**Status:** Pilot refinement underway under D-122. Portfolio promotion has not begun.
+**Status:** Pilot refinement and integrated discovery complete; component promotion approved in direction and prepared for review. Installation, verification and final completeness confirmation are not yet recorded. Full Studio and New Project design remains separately deferred.
 
-### 1. Perfect the pilot — underway
+### 1. Perfect the pilot — complete
 
 **Purpose:** Establish a coherent, useful document-standard system that helps coding agents develop and maintain excellent software while preserving valuable knowledge and minimizing unnecessary documentation administration.
 
-**Completed:** Scope and Purpose and Intended Behavior standards have been revised and installed. The five Scope and Purpose documents have been reconciled. The established UA protections remain unchanged.
+| Component | Disposition and evidence |
+| --- | --- |
+| Scope and Purpose | Revised standard `4f1932c`; five documents reconciled `548c9fa`; stable purpose, precise boundaries, file-specific permission and manual Project Source refresh retained. |
+| Intended Behavior | `50e39ee`, `a40cc79`, `b6e9a66`; four documents reconciled `080a4aa` retaining all 73 UAs and Anti-Drift copies, current menus, Human Summary and Open Questions, and useful technical detail. Obsolete baseline, extension, checklist and review-stop structures retired. INV-013B (`4adaa18`) preserves evidence, not effectiveness claims. |
+| Project Technology and Environment | `38bc66d`: seven sections, Engineering Anti-Drift, established facts and reader contracts; speculative compatibility section retired. TECH-017 retains credential-handling knowledge and limits. |
+| Project ERR-WARN Identifier Registry | `51604d5`: platform-neutral reporting-condition and diagnostic-access registry; first identified report creation trigger; existing logging, privacy, identifiers and retention unchanged. Registry/code regression remains pilot-local evidence. |
+| Agent Code Map | Retained conditional standard and filename; no new maps, rename or redesign. Wider discovery and reuse review stays separate. |
+| Design Retrospective | `87b7da5`, `9b0ebdb`: project/journey scope, Human Summary, flexible evidence-backed contents and designated review; prescribed Anti-Drift copies verified identical. Preliminary findings not evaluated; substantive project-end review remains deferred. |
+| Project Retrospective Reuse Considerations | Rename `64f1f45`, Template references `b7bb8b2`; revised standard `5b3aada`, no predetermined candidate categories or running reuse log; designated near-end review after relevant work works. |
+| Shared README and writing guide | `a51efa9`, `b6e9a66`, `6015047`: retired filename-based applicability; preserve useful investigation until affected behavior demonstrably works, proactively recommend dispositions for user approval, distinguish shared application rules from prescribed Anti-Drift derivation; consult before proposing edits and check destination permissions. INV-013A, INV-013B and INV-014 preserve evidence and limits. |
+| Library interface | KP, INV and TECH; RECIPE retired from active conventions; AutoHotkey `551edbd`, Studio `78a3561`, Template `21aee20`. The local Library README already owns the record formats and admission rules. |
 
-**Underway:** Technology and Environment reconciliation, adoption of the revised Intended Behavior standard in existing documents, and assessment of remaining standards.
+**Evidence limits:** Pilot revisions and reconciliations were reported installed and committed. Bounded Claude consultation was observed. The truncation measurement (905 of 1,599 examined Codex whole-file shell reads) does not establish Claude native Read truncation or reliance on delivered material. Installation and observed consultation do not prove dependable compliance, reduced drift, cross-project effectiveness or measured savings. Substantive retrospective evaluation and further authorized historical-material dispositions remain separate.
 
-### 2. Discover the completed system — not complete
+### 2. Discover the completed system — complete for the selected component
 
-Complete the integrated discovery of the resulting document-standard system after pilot refinement. Reuse established D-103 and D-122 evidence rather than repeating completed investigations.
+Independent Claude and Codex reports dated 2026-12-01 inspected the current standards, complete D-122, applicable Design/UA rules, destination inventories, affected instructions and candidate ledgers. ChatGPT reconciled the findings with the supplied current documents. A small non-menu project can use concise Design without premature maps, registry or retrospectives; a larger project can retain detailed shared and journey Design. This was a source-supported lifecycle assessment, not a newly executed future project. The investigations identified missing standards and Design workflow in Template, competing starters, duplicate profile routing, nonexistent checklist references, stale ERR-WARN acquisition guidance, a circular promotion prerequisite and distinct Codex delivery and Deferred Work dependencies. No new validator, universal boilerplate, synchronization or cross-project automation is justified.
 
-### 3. Promote and improve — not started
+**Component boundary:** Collect the document-system building block without finalizing the New Project process. AutoHotkey keeps local owners; Studio owns shared engineering guidance and explanations plus its local standards; Template supplies reviewed local copies for new projects, which may deliberately evolve independently. Present creation conditions and editing permissions remain in force until expressly reconsidered. Earlier project-end promotion criteria do not reopen already promoted components; the substantive D-059 retrospective review remains separate. The protected Studio Scope and Purpose conflict remains D-123's work.
 
-**Settled destination:** After D-122 is complete, the user intends to promote the document-standards folder into AI Production Studio and Project Template.
+### 3. Promote and improve — installation pending
 
-Preserve the established UA protections and adapt project-specific content appropriately.
+**Approved direction:** Install all nine `document-standards/` files in Studio and Template from AutoHotkey `6015047`, with reviewed creation/checklist corrections and neutralized AutoHotkey-only Intended Behavior and reuse references. Preserve shared historical-material rules, exact prescribed Anti-Drift, existing UA protections and project-local ownership. Reconcile directly conflicting Template root and Design READMEs, interim `getting-started.md`, questionnaire routing and the expressly authorized narrow AGENTS.md profile correction. Remove the two protected Scope and Purpose starters, obsolete project Intended Behavior starter and sample code map. Supplied starters contain placeholders, not actual behavior, UAs or unique approved project facts; their useful concepts remain in standards and existing profile/assumption owners. Do not finalize replacement starters. Explain the system in Studio's Design README and correct shared ERR-WARN standard acquisition and log example. Preserve the Template UA section, Claude grounding, hook, Library README and configuration contracts. No product code or additional machinery.
 
-Document Standards and Document Anti-Drift are carryforward candidates for deliberate Best Ideas acceptance during promotion.
+**Transfer verification and dependencies:** Compare installed files with reviewed package and exact source; verify prescribed Anti-Drift and unchanged UA guidance, deletion and routing effects, hook identity/activation, applicable existing checks and the component lifecycle. Future projects retain per-clone hook activation and verification of locally adapted production-path patterns. Inherited hook execution evidence is Windows-only and does not prove early consultation. D-080 owns outstanding early Codex Design/UA consultation and shared ERR-WARN delivery/synchronization, including the reported 110-byte headroom and stale NOTICE- rule. D-085 owns the missing Template Deferred Work system and existing hook-path dependency. D-123, D-097, D-059 and D-125 retain their independent scopes. D-127 owns the integrated New Project design. Component completion is not whole-system readiness.
 
-Actual promotion requires separate authorization.
+**Best Ideas:** Deliberately accept the three distinct concepts as BI-002, BI-003 and BI-017 with accurate maturity claims. Replace corresponding AutoHotkey CBI entries with references only after the Studio entries exist. Preserve other candidates, BI-014 and its CBI reference.
+
+**Installation evidence:** Not yet established. Record actual repository checkpoints, verified scope, outcomes, remaining check failures and proof limits, the installing agent's completeness self-check and independent confirmation when obtained. Do not mark the component complete until the required installation, proof and confirmation are established.
+
+### BRAINSTORM — Later integrated new-project design
+
+These are our best ideas at this point in the AutoHotkey pilot-to-portfolio stage, not fixed intentions, final answers, the only questions to ask, or a creation checklist. Revisit them with all the collected building blocks and actual experience when the user deliberately turns to the integrated Studio and Project Template design. Component rules presently approved remain in force unless deliberately changed through their owners; the ideas below do not establish new rules.
+
+- New Project journey: establish the appropriate checklist, questions, discussions, sequence and responsibilities for creating a new project from Project Template. Consider the future ownership and contents of `project-creation-questions.md` and `getting-started.md`. Design these together when the collected building blocks are available, not during individual component promotion.
+- Setup: the user wants both establishment of a usable project/development environment and consideration of the product user's first-use setup where relevant. Consider the previously envisaged Setup Journey and at least one accomplishment journey; decide the appropriate allocation and sequence later rather than assuming a fixed journey structure.
+- Document standards: inherit the complete current `document-standards/` folder, including the shared README and Document Anti-Drift writing guide, regardless of when the individual governed documents are created. Each project owns its inherited local standards and may deliberately evolve them; no automatic synchronization. This is an established component direction, not a new requirement to finalize the creation process now.
+- Scope and Purpose: consider creating preliminary skeletons for the project and each journey at the appropriate creation stage. Intended Behavior: consider preliminary outlines for the project and each journey. Decide what can be populated initially, when each document is created, how preliminary wording becomes approved Design, and how Scope and Purpose Project Sources are established and refreshed. Preserve creation from the governing standards rather than maintaining competing starter specifications, unless that settled decision is expressly reconsidered. The skeleton and outline ideas do not themselves authorize empty starters or relax editing permissions.
+- Project Technology and Environment and applicable READMEs: the user envisages these in every project. Determine how technology and environment discussions establish their initial contents and how the necessary human and agent routing is supplied without duplicating standards or facts already owned elsewhere.
+- ERR-WARN registry: the user envisages every project having a registry. Decide whether initial creation or later creation best serves actual needs. This idea does not change the existing standard's first-identified-report creation condition; any change to that condition requires deliberate reconsideration.
+- Agent Code Map: do not create a map automatically for new projects merely because the standard is available. Its applicability remains conditional; the separate engineering-knowledge discovery and reuse review will determine the future of code maps.
+- Design Retrospective and Project Retrospective Reuse Considerations: retain their established user-designated review lifecycles, including explicitly authorized earlier Design Retrospective creation or additions. Do not create empty retrospective starters as part of ordinary project creation.
+- Code Quality Profile: the eventual ownership and selection process remain undecided. The current Template selection in `AGENTS.md` and definitions in `project-creation-questions.md` are starting evidence. Do not restore a profile section in a Scope and Purpose document contrary to its standard.
+
+Other questions worth exploring:
+
+- Which questions genuinely require human judgment, and which facts, recommendations and comparisons can agents establish independently before asking? How can we confer about important choices, finish setup and begin productive work with less repeated effort?
+- How should questionnaires, checklists and preliminary outlines evolve from small tools to larger projects? What should be inherited or created, what can wait until needed, and how can initial Design become established without duplicating specifications?
+- How should product first-use and development-environment setup fit together? How can promoted UA, document, Deferred Work, knowledge and other capabilities compose without needless duplication or administration?
+
+Use this and other topic records as a starting point when D-127 is deliberately activated, alongside the actual then-current Studio and Template. No automatic creation, mandatory questionnaire, fixed starter set or new integration machinery is authorized by recording these possibilities.

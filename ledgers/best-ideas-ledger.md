@@ -52,6 +52,22 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 ## Best Ideas
 
+### BI-002 — Establish stable Scope and Purpose documents early
+
+**Idea:** Establish short, human-readable Scope and Purpose documents for the project and its journeys early enough to guide subsequent Design. A stable purpose, North Star and Agent Anti-Drift give humans and agents a clear basis for judging what belongs and what would be drift. Formalize them deliberately from the governing standard rather than treating a preliminary skeleton as approved intent. Keep the repository authoritative and refresh the complete applicable ChatGPT Project Source set when a Scope and Purpose document changes.
+
+**Value:** Stable intent helps successive conversations and agents avoid repeatedly rediscovering the mission or drifting into adjacent responsibilities. It provides durable direction without freezing implementation choices.
+
+**Source/evidence:** AutoHotkey CBI-002; the five pilot Scope and Purpose documents, their governing standard (`4f1932c`), reconciliation (`548c9fa`) and use as ChatGPT Project Sources. The practice is established in the pilot; attributable development-efficiency gains have not been measured.
+
+### BI-003 — Document Anti-Drift
+
+**Idea:** Give governed project documents short, purpose-specific opening guidance identifying what belongs in the document, what belongs elsewhere, when and by whom it may change, and what must be preserved. Reproduce the governing standard's prescribed wording exactly where applicable. Respect editing permissions, software-read formats and equivalent established protections for documents without a dedicated standard; do not impose universal boilerplate on generated or working records.
+
+**Value:** Putting ownership and preservation guidance with the document can help agents prevent misplaced content, unauthorized changes and incidental loss of valuable knowledge without expanding every standing instruction. It complements, rather than replaces, authoritative rules, actual consultation and review.
+
+**Source/evidence:** AutoHotkey CBI-003, D-103, `INV-013A`, installed Anti-Drift sections, bounded fresh-Claude consultation observations and D-122's reviewed standards and guide. Installation and observed consultation are evidence; dependable consultation, universal compliance and measured reduction in drift remain unestablished.
+
 ### BI-014 — User Agreements (UAs)
 
 **Idea:** User Agreements are one of our best ideas because explicitly agreeing on what the human will do, will not do, or is willing to accept can significantly improve the design of the software. Instead of building complex automation, safeguards and recovery mechanisms to handle every possible situation, we can identify situations where a simple human commitment, an occasional manual action or an accepted limitation allows for a simpler, more reliable and more maintainable design without compromising the intended result.
@@ -59,3 +75,11 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 **Value:** User Agreements expand the design possibilities available to us. Recording these agreements independently of their technical implementation preserves their value as technologies, architectures and implementations evolve. This makes User Agreements a fundamental design concept of the Production Studio.
 
 **Source/evidence:** Originated as AutoHotkey CBI-014. AutoHotkey's extensive development, practical use and refinement of User Agreements established the detailed conventions in `1AutoHotkey/design/README.md` under `User Agreements`. Those conventions govern deliberate human approval, qualification, wording, scope and preservation of actual agreements. Production Studio Foundations, `design/design-behavior-details.md` → `UA — User Agreement`, defines the foundational concept.
+
+### BI-017 — Document Standards
+
+**Idea:** Establish a coherent set of project-local document standards defining the purpose, ownership, useful structure, editing authority, preservation and lifecycle of recurring documents. Give each its applicable prescribed Anti-Drift and copy-ready starting template. Let structure follow purpose: stable sections where valuable, flexible evolving Design where needed. New projects inherit and may deliberately adapt reviewed standards without an ongoing dependency on the pilot.
+
+**Value:** Useful standards can help successive agents create and maintain documentation without repeatedly inventing structures, competing for authority or losing knowledge. Improvements learned in one project can benefit subsequent projects while leaving project-specific decisions with local owners.
+
+**Source/evidence:** AutoHotkey CBI-017, D-103 and D-122's seven standards, shared README and writing guide, including Scope and Purpose, Intended Behavior and Technology and Environment revisions. `INV-013A`, `INV-013B` and `INV-014` preserve evidence and its limits. Cross-project effectiveness and savings remain expected benefits; the substantive Design Retrospective evaluation remains separate.
