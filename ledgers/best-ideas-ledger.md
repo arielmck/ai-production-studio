@@ -76,6 +76,14 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 **Source/evidence:** Originated as AutoHotkey CBI-014. AutoHotkey's extensive development, practical use and refinement of User Agreements established the detailed conventions in `1AutoHotkey/design/README.md` under `User Agreements`. Those conventions govern deliberate human approval, qualification, wording, scope and preservation of actual agreements. Production Studio Foundations, `design/design-behavior-details.md` → `UA — User Agreement`, defines the foundational concept.
 
+### BI-016 — Preserve postponed thoughts and work through Deferred Work
+
+**Idea:** Protect concentration by capturing deliberately postponed thoughts faithfully, allowing understanding and evidence to accumulate naturally, exploring the real objective upon activation, and preserving what is needed for complete resolution. Harvest continuing-value knowledge before deleting completed or deliberately retired entries.
+
+**Value:** Humans can remain focused without losing emerging ideas. Agents can recover useful context, evidence and decisions without unnecessary rediscovery, premature interpretation or repeated work.
+
+**Source/evidence:** AutoHotkey CBI-016; the recorded August 9 capture incident; D-083 knowledge harvesting; independent Deferred Work usefulness investigations. See the Deferred Work topic in the Pilot-to-Portfolio Review and Promotion Ledger for the reviewed improvements and verification boundaries.
+
 ### BI-017 — Document Standards
 
 **Idea:** Establish a coherent set of project-local document standards defining the purpose, ownership, useful structure, editing authority, preservation and lifecycle of recurring documents. Give each its applicable prescribed Anti-Drift and copy-ready starting template. Let structure follow purpose: stable sections where valuable, flexible evolving Design where needed. New projects inherit and may deliberately adapt reviewed standards without an ongoing dependency on the pilot.

@@ -145,3 +145,25 @@ Other questions worth exploring:
 - How should product first-use and development-environment setup fit together? How can promoted UA, document, Deferred Work, knowledge and other capabilities compose without needless duplication or administration?
 
 Use this and other topic records as a starting point when D-127 is deliberately activated, alongside the actual then-current Studio and Template. No automatic creation, mandatory questionnaire, fixed starter set or new integration machinery is authorized by recording these possibilities.
+
+## Deferred Work
+
+**Status:** Installed and verified; independent completeness confirmation pending.
+
+### 1. Perfect the pilot
+
+Human and agent usefulness inquiries and creative alternatives established that Deferred Work protects concentration and preserves useful return context. The user approved faithful designated capture, natural accumulation, exploration before defining completion, and complete resolution. Existing pilot entries and binding restrictions remain intact; the pilot ledger was relocated and its capture rule and Document Anti-Drift reconciled.
+
+### 2. Discover the completed system
+
+Independent investigations established useful capture and continuity, premature interpretation at capture, knowledge harvesting before deletion, and the distinction between preserving a constraint and delivering it when needed. Existing entry-heading recognition, commit-hook guarantees and local ownership were preserved. No routine historical-entry conversion or new management mechanism was justified.
+
+### 3. Promote and improve
+
+The initially empty local ledgers, applicable navigation and instructions are installed in AI Production Studio and Project Template. AutoHotkey's ledger and both existing hook paths are reconciled. BI-016 and its originating CBI reference record the promoted idea. The transfer does not establish the integrated New Project workflow or resolve D-080.
+
+**Revisions:** AutoHotkey `b37489a`; Project Template `4a26ab9`; AI Production Studio, the checkpoint that adds this topic.
+
+**Verification:** Both new ledgers contain the approved document, byte-identical to each other, with no entries. AutoHotkey's ledger moved to `ledgers/deferred-work-ledger.md` with all 27 entry headings unchanged; its only content changes are the Document Anti-Drift, identical to the new ledgers, a `## Guidelines` heading separating it from the retained pilot guidelines, the designated-capture paragraph, D-085's settled direction, `Started:` line and `Done when`, and D-080's exception sentence. Both hooks watch `ledgers/deferred-work-ledger.md`. In disposable Git repositories using each edited hook with locally configured activation, a capture commit was accepted without records; an entry deletion was refused without records, with only the Design reconciliation record and with only the UA impact record, each time leaving HEAD and the staged deletion unchanged; it was accepted with both records, which remained in the message. The fixtures were removed. No tracked reference to the old path remains apart from D-085's own earlier sentence. Codex standing instructions measured 24,435 of 24,576 bytes; Project Conventions checks 1–7 passed, and the known D-080 synchronization failure in check 8 is unchanged.
+
+**Limitations:** Execution was verified on Windows only. AI Production Studio has no commit hook, so its ledger has no deletion enforcement. AutoHotkey's retained pilot guidelines still ask for an initial `Done when` on new AutoHotkey entries. The 2026-08-09 capture incident cited by BI-016 was removed from AutoHotkey's ledger with the replaced capture paragraph; its text remains at `how-we-work/deferred-work-ledger.md` in AutoHotkey `a06e14b`.

@@ -9,7 +9,7 @@ for a long time, or indefinitely.
 
 This is a provisional first version. Its fuller design is deferred as `D-099`
 in the AutoHotkey Deferred Work ledger
-(`C:\Users\ariel\Projects\1AutoHotkey\how-we-work\deferred-work-ledger.md`).
+(`C:\Users\ariel\Projects\1AutoHotkey\ledgers\deferred-work-ledger.md`).
 
 ## Identity and naming
 

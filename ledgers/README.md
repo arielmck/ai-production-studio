@@ -6,7 +6,7 @@ This README owns navigation to Studio-wide ledgers and identifies their respecti
 
 ## Purpose
 
-This directory contains Studio-wide ledgers that preserve and develop valuable information across Production Studio projects. Each ledger defines its own purpose, contents, authority and lifecycle.
+This directory contains Studio-wide knowledge and review ledgers and AI Production Studio's own Deferred Work Ledger. Each ledger defines its own purpose, contents, authority and lifecycle.
 
 ## Best Ideas Ledger
 
@@ -17,3 +17,7 @@ Project-specific Deferred Work and unreviewed Carryforward Best Ideas remain wit
 ## Pilot-to-Portfolio Review and Promotion Ledger
 
 `pilot-to-portfolio-review-and-promotion-ledger.md` records the coverage, decisions, results and evidence of deliberately selected Pilot-to-Portfolio reviews, from improving the pilot through discovery and promotion into AI Production Studio and Project Template. Its temporary Working Considerations sections support active topics until completion.
+
+## Deferred Work Ledger
+
+`deferred-work-ledger.md` holds AI Production Studio's own deliberately postponed matters. Project Template provides the starting local Deferred Work Ledger for future projects. During Pilot-to-Portfolio, outstanding pilot and promotion work remains in AutoHotkey.
