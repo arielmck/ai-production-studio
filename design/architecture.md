@@ -18,36 +18,17 @@ configuration files are backed up for human recovery.
 
 ### Repositories
 
-Each is listed with its GitHub name and the local folder that holds it, because
-the two differ and an agent needs the folder to find anything on disk.
+The human-maintained `production-studio-projects-registry.md` in the Studio root records project folder names, Standards Participation and permanent port assignments. Local folder names may differ from GitHub repository names; establish the correct repository identity from authorized repository information.
 
-- **ai-production-studio** — GitHub `ai-production-studio`, folder
-  `C:\Users\ariel\Projects\ai-production-studio`. The authoritative explanation
-  of the studio: purpose, cross-agent working principles, and this map.
-- **project-template** — GitHub `project-template`, folder
-  `C:\Users\ariel\Projects\project-template`. The reusable structure and files a
-  new project starts from. It carries project-level requirements only, and
-  points here for anything studio-wide.
-- **1AutoHotkey** — GitHub `autohotkey-menu`, folder
-  `C:\Users\ariel\Projects\1AutoHotkey`. The pilot project. It automates
-  starting, arranging, and stopping the production environment, and it is where
-  studio practices are proven before they are generalized.
-- **2hearforreal** — GitHub `hearforreal`, folder
-  `C:\Users\ariel\Projects\2hearforreal`. The primary software product being
-  developed through the studio.
-- **Backup-Files-Needed-In-Case-Of-New-Computer** — private GitHub
-  `arielmck/backup-files-needed-in-case-of-new-computer`, folder
-  `C:\Users\ariel\Projects\Backup-Files-Needed-In-Case-Of-New-Computer`.
-  A manually requested, off-computer human-recovery copy of the exact approved
-  Claude Code and Codex configuration selection. Its own README is the
-  authoritative file-selection and manual-restore guide. This unnumbered
-  special-purpose utility is not a normal Station project.
+AI Production Studio (`ai-production-studio`) owns the shared methodology and engineering guidance. Project Template (`project-template`) provides the reusable starting foundation for new projects. AutoHotkey (local folder `1AutoHotkey`, GitHub `autohotkey-menu`) automates the development environment and serves as the Production Studio pilot.
+
+The special-purpose configuration-backup repository serves the human-recovery responsibility described in `Backup Files Needed in Case of a New Computer` below. It is not included in ordinary portfolio investigations.
 
 ### Permanent project ports
 
 Every project that participates in normal Development Environment positions receives one permanent unique localhost port, even if it has no development server. An unnumbered special-purpose utility used only by a menu command, such as the configuration-backup repository, requires no port while it does not occupy a position. If a deliberate future workflow will put such a repository in a Station, assign its permanent port before establishment. Once a port is assigned, never reassign it to another project.
 
-Ariel assigns and reviews ports in her human-only project/status/port record. Coding agents do not access that record and do not choose a project's port; when establishing a project whose port has not yet been supplied, they ask Ariel for it.
+Ariel assigns and reviews ports in `production-studio-projects-registry.md`. Coding agents may consult the registry but do not choose a project's port; when establishing a project whose port has not yet been supplied, they ask Ariel for it.
 
 Each project repository records its assigned port in the repository-root `Port-Durable-Unique-Never-Reused.txt`. That file contains only the port number and is the agent-visible durable record of the project's assignment.
 
@@ -171,7 +152,9 @@ instead of summarizing it.
 
 ### Backup Files Needed in Case of a New Computer
 
-The private `Backup-Files-Needed-In-Case-Of-New-Computer` repository is Ariel's
+The private `Backup-Files-Needed-In-Case-Of-New-Computer` repository (GitHub
+`arielmck/backup-files-needed-in-case-of-new-computer`, local folder
+`C:\Users\ariel\Projects\Backup-Files-Needed-In-Case-Of-New-Computer`) is Ariel's
 manual recovery archive for selected global Claude Code and Codex configuration.
 Its `README.md` holds the **single authoritative, as-of-dated source-file
 selection**, restoration paths, and anti-drift rules. The repository-owned backup
