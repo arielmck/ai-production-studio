@@ -66,7 +66,7 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 **Value:** Putting ownership and preservation guidance with the document can help agents prevent misplaced content, unauthorized changes and incidental loss of valuable knowledge without expanding every standing instruction. It complements, rather than replaces, authoritative rules, actual consultation and review.
 
-**Source/evidence:** AutoHotkey CBI-003, D-103, `INV-013A`, installed Anti-Drift sections, bounded fresh-Claude consultation observations and D-122's reviewed standards and guide. Installation and observed consultation are evidence; dependable consultation, universal compliance and measured reduction in drift remain unestablished.
+**Source/evidence:** AutoHotkey CBI-003, the D-103 investigation and `INV-013A`, installed Anti-Drift sections and bounded fresh-Claude consultation observations. The reviewed standards, `document-standards/README.md` and `document-standards/0-how-to-write-document-anti-drift-sections.md` are installed in AutoHotkey, AI Production Studio and Project Template. The `Document Standards` topic in `ledgers/pilot-to-portfolio-review-and-promotion-ledger.md` records their promotion, evidence and limitations. Installation and observed consultation are evidence; dependable consultation, universal compliance and measured reduction in drift remain unestablished.
 
 ### BI-014 — User Agreements (UAs)
 
@@ -82,4 +82,4 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 **Value:** Useful standards can help successive agents create and maintain documentation without repeatedly inventing structures, competing for authority or losing knowledge. Improvements learned in one project can benefit subsequent projects while leaving project-specific decisions with local owners.
 
-**Source/evidence:** AutoHotkey CBI-017, D-103 and D-122's seven standards, shared README and writing guide, including Scope and Purpose, Intended Behavior and Technology and Environment revisions. `INV-013A`, `INV-013B` and `INV-014` preserve evidence and its limits. Cross-project effectiveness and savings remain expected benefits; the substantive Design Retrospective evaluation remains separate.
+**Source/evidence:** AutoHotkey CBI-017 and D-103; the seven reviewed standards, shared README and writing guide installed in `document-standards/` in AutoHotkey, AI Production Studio and Project Template, including the Scope and Purpose, Intended Behavior and Technology and Environment revisions. The `Document Standards` topic in `ledgers/pilot-to-portfolio-review-and-promotion-ledger.md` records the dispositions, source checkpoints, promotion and proof. AutoHotkey `INV-013A`, `INV-013B` and `INV-014` preserve investigation evidence and its limits. Cross-project effectiveness and savings remain expected benefits; the substantive Design Retrospective evaluation remains separate.

@@ -22,3 +22,5 @@ Each is listed by its GitHub name and the local folder that holds it, because th
 Project-wide design documentation is located in `design/`. Studio-wide ledgers are located in `ledgers/`; its README identifies their respective responsibilities.
 
 Journey-specific documentation is located in `design/journeys/`.
+
+`document-standards/README.md` introduces the project-local document standards and Document Anti-Drift. `design/README.md` explains the reusable document system and its relationship to Project Template and future projects.
