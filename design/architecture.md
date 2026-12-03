@@ -215,8 +215,8 @@ an accepted human prerequisite or refusal, or substantially covered by an
 existing capability. A rule found only after an approach has already been
 chosen is too late to prevent unnecessary design.
 
-`INV-010A` in the AutoHotkey Project Proven Solutions Library
-(`C:\Users\ariel\Projects\1AutoHotkey\project-proven-solutions-library`)
+`INV-010A` in the AutoHotkey Project Acquired Knowledge Library
+(`C:\Users\ariel\Projects\1AutoHotkey\project-acquired-knowledge-library`)
 preserves the verified evidence and boundaries behind these concerns. This
 section preserves only the current proposed direction. Deferred Work `D-080`
 and `D-082` in the AutoHotkey ledger own the future work. The separate
@@ -382,8 +382,9 @@ solution's proven assumptions still cover the present task and whether the
 correct response is direct reuse, generalizing its owner, superseding it for a
 broader case while preserving its narrower proof, or using something different.
 
-That question should use the Project Proven Solutions Library's existing Proven
-Scope and Supersession model rather than inventing a competing evidence system.
+That question should reuse the matching-evidence and supersession safeguards in
+the AutoHotkey Project Acquired Knowledge Library's README rather than inventing
+a competing evidence system.
 Its policy is settled in `design/implementation-rules.md`
 → `Establish the need; reuse existing behavior`.
 
