@@ -68,6 +68,14 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 **Source/evidence:** AutoHotkey CBI-003, the D-103 investigation and `INV-013A`, installed Anti-Drift sections and bounded fresh-Claude consultation observations. The reviewed standards, `document-standards/README.md` and `document-standards/0-how-to-write-document-anti-drift-sections.md` are installed in AutoHotkey, AI Production Studio and Project Template. The `Document Standards` topic in `ledgers/pilot-to-portfolio-review-and-promotion-ledger.md` records their promotion, evidence and limitations. Installation and observed consultation are evidence; dependable consultation, universal compliance and measured reduction in drift remain unestablished.
 
+### BI-013 — Project Acquired Knowledge Library
+
+**Idea:** Preserve acquired engineering knowledge in three complementary record types: KP to avoid repeating known problems, incorrect diagnoses and unsuccessful corrections; INV to avoid repeating investigations and benefit from established discoveries; and TECH to repeat or adapt effective engineering methods. Preserve useful learning, reasoning, evidence and applicability limits without requiring every investigation to reach a proven solution. Each project owns its Library and acquired knowledge.
+
+**Value:** Successive agents and projects benefit from accumulated engineering experience without repeating valuable work or depending on the user's recollection. This supports progressively better software and faster development.
+
+**Source/evidence:** Originated as AutoHotkey CBI-013. The refined Library is installed in AutoHotkey, AI Production Studio and Project Template. See the Project Acquired Knowledge Library topic in ledgers/pilot-to-portfolio-review-and-promotion-ledger.md for evidence and limitations.
+
 ### BI-014 — User Agreements (UAs)
 
 **Idea:** User Agreements are one of our best ideas because explicitly agreeing on what the human will do, will not do, or is willing to accept can significantly improve the design of the software. Instead of building complex automation, safeguards and recovery mechanisms to handle every possible situation, we can identify situations where a simple human commitment, an occasional manual action or an accepted limitation allows for a simpler, more reliable and more maintainable design without compromising the intended result.

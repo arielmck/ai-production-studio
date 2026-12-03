@@ -173,3 +173,37 @@ The initially empty local ledgers, applicable navigation and instructions are in
 ### BRAINSTORM — Later integrated new-project design
 
 Whether useful initial Deferred Work entries should accompany new projects remains open. Reconsider this when D-127 is deliberately activated. The promoted ledgers remain initially empty; this possibility does not authorize populating them now.
+
+## Project Acquired Knowledge Library
+
+### 1. Develop an excellent future system using the pilot
+
+The Library preserves acquired engineering knowledge to improve future decisions, avoid repeated mistakes and investigations, and reuse effective methods without depending on human recollection.
+
+The refined standard prioritizes continuing usefulness, trustworthy evidence, negative knowledge, flexible organization and preservation of established detail. Recurrence, completed investigations and repeated success are not universal admission requirements.
+
+AutoHotkey's existing records were refined in 026eec1, f135944 and 987ce71. The renamed Library and revised README were installed in fae5fcf, preserving established knowledge, identities and necessary local safeguards without compulsory legacy conversion.
+
+### 2. Discover the completed system
+
+Each project owns its Library, records and governing README. AI Production Studio's design/design-behavior-details.md describes the shared concepts and their purpose.
+
+AutoHotkey retains its local TECH synchronization and Reproducible commit and Handoff requirements. These are not future-project requirements. The obsolete interactive-check hook branch was removed without deleting an actual regression.
+
+Earlier pilot investigations established actual Library use and reuse of prior findings, including INV-008. Collection-wide retrieval reliability, quantified savings and cross-project reuse effectiveness remain unestablished.
+
+### 3. Promote and improve
+
+All three repositories have project-acquired-knowledge-library/README.md. AutoHotkey retains its records and compatibility section. AI Production Studio and Project Template start with empty Libraries containing the identical approved general standard, including Document Anti-Drift.
+
+The Studio's shared conceptual descriptions, both destination Design navigation files and both retrospective document standards are reconciled.
+
+Installation evidence: AutoHotkey fae5fcf; AI Production Studio 6310fdb; Project Template 303359b.
+
+ChatGPT independently verified the committed Library paths, matching general READMEs, terminology, navigation and affected document standards. Claude reported successful byte comparisons and Git validation.
+
+Future projects inherit the Library without additional schema, migration or validation machinery.
+
+The existing Design README routes establish navigation, not demonstrated agent consultation. Project Template lacks a direct Library instruction in AGENTS.md, and AI Production Studio has no repository-level agent instruction file. Reliable delivery remains within D-080; broader discovery and reuse architecture remains within D-097.
+
+BI-013 records the accepted idea. AutoHotkey retains CBI-013 as its promotion reference.
