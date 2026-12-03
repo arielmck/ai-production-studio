@@ -1,19 +1,27 @@
-# AI Production Studio
+# README — AI Production Studio
 
-An extremely efficient production studio for creating AI-assisted software products.
+## Document Anti-Drift
+
+This README owns Studio orientation and navigation to its authoritative documents and components. Keep operative engineering instructions, architectural decisions, technical configuration and detailed records with their respective owners. Maintain navigation as authorized changes affect it; do not summarize authoritative material into another independently maintained rulebook or specification.
 
 ## Purpose
 
-This project defines the methodology, tools, workflows, and standards used to plan, design, build, review, test, and maintain software with AI coding agents.
+An extremely efficient production studio for creating AI-assisted software products. Use this guide to find the current owner of the information needed for a Studio decision.
 
-## Related Repositories
+## Where to work
 
-The [Production Studio Projects Registry](production-studio-projects-registry.md) records project participation and permanent port assignments. [Architecture](design/architecture.md) explains the Studio's shared components and their responsibilities.
+| Document or location | Consult it for |
+| --- | --- |
+| [`design/project/design-scope-and-purpose.md`](design/project/design-scope-and-purpose.md) | The Studio's enduring purpose and boundaries. |
+| [`design/foundations.md`](design/foundations.md) | Principles, foundational concepts and their reasons. |
+| [`design/engineering-rules.md`](design/engineering-rules.md) | Mandatory shared guidance before the engineering decisions it governs. |
+| [`design/architecture.md`](design/architecture.md) | How the Studio's systems relate, their responsibilities and integration contracts. |
+| [`design/project/project-technology-and-environment.md`](design/project/project-technology-and-environment.md) | Established technical facts and necessary configuration or operating knowledge. |
+| [`design/README.md`](design/README.md) | Design workflow, reusable Design systems and local ownership. |
+| [`document-standards/README.md`](document-standards/README.md) | Document standards and Document Anti-Drift. |
+| [`project-acquired-knowledge-library/README.md`](project-acquired-knowledge-library/README.md) | Local acquired knowledge and its governing conventions. |
+| [`design/evolving-practices/README.md`](design/evolving-practices/README.md) | Evidence-informed practices that may evolve. |
+| [`ledgers/README.md`](ledgers/README.md) | Review, promotion and accepted idea records. |
+| [`production-studio-projects-registry.md`](production-studio-projects-registry.md) | Project participation, repository selection and permanent port assignments. |
 
-## Documentation
-
-Project-wide design documentation is located in `design/`. Studio-wide ledgers are located in `ledgers/`; its README identifies their respective responsibilities.
-
-Journey-specific documentation is located in `design/journeys/`.
-
-`document-standards/README.md` introduces the project-local document standards and Document Anti-Drift. `design/README.md` explains the reusable document system and its relationship to Project Template and future projects.
+Project and journey Design use `design/project/` and `design/journeys/`. Project Template provides the reusable starting foundation for new projects; each project owns its local product and Design. Architecture describes the related components and their responsibilities. The links above are navigation, not evidence of automatic instruction delivery or permission to edit a destination.

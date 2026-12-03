@@ -1,41 +1,25 @@
 # design-scope-and-purpose.md
 
 Project: AI Production Studio
-Journey: none, this is a main project file
+
+## Document Anti-Drift
+
+Apart from this fixed section, this document contains exactly three sections, in order: a one-paragraph `Scope and Purpose`, a one-sentence `North Star`, and an agent-facing `Anti-Drift` of one to three paragraphs (four when genuinely necessary), optionally followed by a short numbered list of feature tests. Metadata identifies the document's subject only. Detailed behavior and divisions of responsibility belong in Intended Behavior, implementation guidance in its appropriate Design or code owner, code navigation in its navigation owner, and process history in its established history or evidence owner; do not add these or additional sections here.
+
+Consult `document-standards/design-scope-and-purpose-document-standard.md` before formulating, proposing, or making changes; modifications to this file are prohibited unless the user explicitly requests changes to this specific file. Preserve established information outside the expressly authorized change; do not incidentally remove or condense it, and preserve unique misplaced information until its relocation is authorized.
 
 ## Scope and Purpose
 
-The AI Production Studio defines the methodology, tools, workflows, and
-standards used to plan, design, build, review, test, and maintain software with
-AI coding agents. It is built for roughly 20 to 50 projects, most of them
-personal web applications. It owns what every project shares, including how the
-agents and Ariel work together. Each project repository owns its own product,
-its own rules, and its own design.
-
-Efficient agent communication is part of that infrastructure, not a preference.
-A report that buries its result costs reading time. A message that leaves the
-decision unclear costs a round of clarification. Both are paid again in every
-project, so across 20 to 50 projects a communication defect multiplies instead
-of being absorbed. Work on how an agent writes is therefore studio work, and its
-results are recorded here rather than in whichever project happened to expose
-the problem.
+AI Production Studio enables us to conceive, develop, verify and maintain increasingly excellent software with AI agents across a growing portfolio anticipated to comprise roughly 20 to 50 projects, primarily personal web applications. It establishes shared engineering practices, useful tooling and reusable project foundations so each project benefits from what we have learned, while retaining its own product decisions and appropriate local ownership. Effective human-agent communication is part of the engineering system: humans should understand the real choices and results without repeated interpretation or unnecessary effort.
 
 ## North Star
 
-One place explains how work is done with AI agents, every project inherits it
-without copying it, and a person can act on any agent's message the first time
-they read it.
+I can create better and better software, faster and faster, with agents that make excellent engineering decisions, learn from previous work and communicate so I can understand and act without unnecessary effort.
 
 ## Anti-Drift
 
-**One agent's interaction rules are never promoted into universal rules.** What
-ChatGPT needs is not what Claude Code needs, and what Gemini will need is
-unknown. Principles that hold whatever the agent are recorded here. An agent's
-own system stays with that agent and is named here, never restated.
+Do not turn one project's choices or one agent's interaction system into universal requirements merely because they worked there. Shared authority is maintained once; reusable starting material and local decisions may belong to the projects that inherit and use them. Preserve the distinction between shared engineering principles and agent-specific or project-specific mechanisms.
 
-**The rationale is written once.** Other repositories carry a short pointer that
-names the file. A pointer cannot fall out of date; a summary always does.
+Do not absorb the substantive responsibilities of the human or the products being developed. The Studio improves how we create software; it does not dictate unnecessary uniformity in the software we create or make human decisions on the user's behalf.
 
-**The studio does not accumulate process for its own sake.** Before a rule is
-added, check whether an existing rule already covered the failure and simply went
-unapplied. Prefer deleting a rule that never fires to adding one that might.
+Do not accumulate process, rules or infrastructure for their own sake. Prefer applying or improving an existing owner to adding another; judge new responsibilities by the actual improvement they bring to engineering quality and the complete cost of developing and using software.

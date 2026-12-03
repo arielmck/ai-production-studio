@@ -68,6 +68,14 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 **Source/evidence:** AutoHotkey CBI-003, the D-103 investigation and `INV-013A`, installed Anti-Drift sections and bounded fresh-Claude consultation observations. The reviewed standards, `document-standards/README.md` and `document-standards/0-how-to-write-document-anti-drift-sections.md` are installed in AutoHotkey, AI Production Studio and Project Template. The `Document Standards` topic in `ledgers/pilot-to-portfolio-review-and-promotion-ledger.md` records their promotion, evidence and limitations. Installation and observed consultation are evidence; dependable consultation, universal compliance and measured reduction in drift remain unestablished.
 
+### BI-005 — Make trustworthy progress easy to establish
+
+**Idea:** Design software and its development so that meaningful working behavior is easy to establish, failures can be understood from useful evidence, and the agreed result can be proved without unnecessary machinery or human trial-and-error. Establish genuine success before building, distinguish consequential success from its presentation and cleanup, use the actual relevant running software, and reuse prior evidence only within its still-valid assumptions. Keep permanent regression protection where its value earns its continuing cost; accepted human judgment or manual responsibilities remain legitimate.
+
+**Value:** Early trustworthy feedback reduces avoidable development and debugging work, prevents false completion or unnecessary repetition of completed actions, and protects human attention while preserving the intended result and necessary guarantees.
+
+**Source/evidence:** Originated in AutoHotkey CBI-005, CBI-010 and CBI-011. D-083 transfer and visible-opening evidence distinguished successful consequential work from secondary results; the pilot's stale-runtime and wrong-desktop investigations exposed invalid proof; the human-testing experience and accepted manual boundaries informed the attention tradeoff. The future guidance was selected through the Proof and Debugging promotion's independent conceptual and technical assessments. See the Pilot-to-Portfolio Review and Promotion Ledger topic for the installed owners and evidence limits. These observations support the design direction; cross-project effectiveness and measured savings remain unestablished.
+
 ### BI-013 — Project Acquired Knowledge Library
 
 **Idea:** Preserve acquired engineering knowledge in three complementary record types: KP to avoid repeating known problems, incorrect diagnoses and unsuccessful corrections; INV to avoid repeating investigations and benefit from established discoveries; and TECH to repeat or adapt effective engineering methods. Preserve useful learning, reasoning, evidence and applicability limits without requiring every investigation to reach a proven solution. Each project owns its Library and acquired knowledge.
@@ -82,7 +90,7 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 **Value:** User Agreements expand the design possibilities available to us. Recording these agreements independently of their technical implementation preserves their value as technologies, architectures and implementations evolve. This makes User Agreements a fundamental design concept of the Production Studio.
 
-**Source/evidence:** Originated as AutoHotkey CBI-014. AutoHotkey's extensive development, practical use and refinement of User Agreements established the detailed conventions in `1AutoHotkey/design/README.md` under `User Agreements`. Those conventions govern deliberate human approval, qualification, wording, scope and preservation of actual agreements. Production Studio Foundations, `design/design-behavior-details.md` → `UA — User Agreement`, defines the foundational concept.
+**Source/evidence:** Originated as AutoHotkey CBI-014. AutoHotkey's extensive development, practical use and refinement of User Agreements established the detailed conventions in `1AutoHotkey/design/README.md` under `User Agreements`. Those conventions govern deliberate human approval, qualification, wording, scope and preservation of actual agreements. Production Studio Foundations, `ai-production-studio/design/foundations.md` → `UA — User Agreement`, defines the foundational concept.
 
 ### BI-016 — Preserve postponed thoughts and work through Deferred Work
 

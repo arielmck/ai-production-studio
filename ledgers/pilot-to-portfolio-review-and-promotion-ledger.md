@@ -14,7 +14,7 @@ AutoHotkey is a working pilot and source of engineering experience, not a specif
 
 Record each deliberately selected topic under the following three stages, with an optional temporary Working Considerations section. Identify specific files, sections, mechanisms and dependencies where they establish meaningful coverage; record decisions and evidence rather than reproducing the operative material or a conversation transcript.
 
-1. **Conceive excellent future practices and challenge them with evidence:** Record the future human purpose, selected scope, worthwhile alternatives, settled decisions and supporting or contrary evidence. Use relevant pilot experience and external engineering knowledge to challenge the proposed future practice. Apply the principle “Engineer for the intended human use, not every technically possible use” in `design/design-behavior-details.md` when assessing usefulness and necessary responsibilities. Record any separately agreed pilot refinement where it materially contributes to the result; do not require pilot adaptation merely to promote a topic.
+1. **Conceive excellent future practices and challenge them with evidence:** Record the future human purpose, selected scope, worthwhile alternatives, settled decisions and supporting or contrary evidence. Use relevant pilot experience and external engineering knowledge to challenge the proposed future practice. Apply the principle “Engineer for the intended human use, not every technically possible use” in `design/foundations.md` when assessing usefulness and necessary responsibilities. Record any separately agreed pilot refinement where it materially contributes to the result; do not require pilot adaptation merely to promote a topic.
 2. **Establish the selected design and installation requirements:** Record the selected future practice, relevant owners, applicability, agent consultation paths, mechanisms, checks, dependencies, representative future use and evidence limits. Distinguish established facts and proof from conceptual coverage, expected benefits and unresolved questions.
 3. **Institute, verify and reconcile:** Record approved destinations, applicable project-local adaptations, completed installations and verification, and any remaining scope or blockers. Mark promotion complete only when the agreed future result has been installed, verified and reconciled within its approved boundaries. Preserve the working pilot unless a change independently earns its place there.
 
@@ -188,7 +188,7 @@ AutoHotkey's existing records were refined in 026eec1, f135944 and 987ce71. The 
 
 ### 2. Discover the completed system
 
-Each project owns its Library, records and governing README. AI Production Studio's design/design-behavior-details.md describes the shared concepts and their purpose.
+Each project owns its Library, records and governing README. AI Production Studio's design/foundations.md describes the shared concepts and their purpose.
 
 AutoHotkey retains its local TECH synchronization and Reproducible commit and Handoff requirements. These are not future-project requirements. The obsolete interactive-check hook branch was removed without deleting an actual regression.
 
@@ -209,3 +209,19 @@ Future projects inherit the Library without additional schema, migration or vali
 The existing Design README routes establish navigation, not demonstrated agent consultation. Project Template lacks a direct Library instruction in AGENTS.md, and AI Production Studio has no repository-level agent instruction file. Reliable delivery remains within D-080; broader discovery and reuse architecture remains within D-097.
 
 BI-013 records the accepted idea. AutoHotkey retains CBI-013 as its promotion reference.
+
+## Proof and Debugging
+
+### 1. Conceive excellent future practices and challenge them with evidence
+
+The purpose is to produce better and better software, faster and faster, by eliminating avoidable debugging, making necessary debugging increasingly efficient, and establishing trustworthy completion at the lowest worthwhile engineering cost. The selected direction combines human-centered and simpler design, inexpensive meaningful feedback before dependent work, evidence-directed correction of the owning cause, credible proof of the actual result and affected interactions, valid prior evidence, and proportionate human and regression effort. Independent Claude and Codex conceptual reports, ChatGPT's independent synthesis and the subsequent independent technical investigations challenged this direction against actual AutoHotkey experience and representative future projects. The pilot supplied evidence of false success at partial boundaries, stale-runtime evidence, speculative patch chains, unnecessary human trials and disproportionate verification costs; it did not establish universal attempt counts, fixed diagnostic stages or mandatory all-check commands as the best future practices.
+
+### 2. Establish the selected design and installation requirements
+
+The shared operative authority is AI Production Studio's `design/engineering-rules.md`; `design/foundations.md` explains the enduring principles and rationale. Project Template routes agents to that authority, preserves the immediate decision cues and local profile, and uses proportionate verification guidance in `AGENTS.md`, `README.md`, `getting-started.md` and `project-creation-questions.md`. The coordinated organization separates logical architecture, actual technology/environment facts and inactive bounded-delivery brainstorming. General proof guidance replaces the Template's fixed debugging ladder, attempt and human-run quotas, forced removal timer, unconditional frozen boundaries, universal restart, mandatory all-check command and default calibration line without discarding their useful purposes or the project's required safeguards. AutoHotkey's existing local mechanisms and agreements remain intact. BI-005 recognizes the combined genuine-success, valid-proof and human-attention idea from CBI-005, CBI-010 and CBI-011; CBI-008's root-cause correction is retained in the existing operative authority rather than duplicated as a separate Best Idea.
+
+The approved installation reconciles the renamed canonical files, the Claude import, Codex authority and synchronized-copy identities, the existing Project Conventions reader and affected live references. No new proof framework or delivery subsystem is introduced. The known incomplete Codex synchronized copy and broader reliable delivery/discovery work remain separate dependencies; the explicit current-authority consultation route is not proof of consultation. A small personal application may use ordinary direct verification of a meaningful working increment; a larger or consequential behavior may require more focused proof of its actual guarantees. Neither conceptual coverage nor these illustrative cases establish realized savings or cross-project use.
+
+### 3. Institute, verify and reconcile
+
+Installation and verification are outstanding. Record actual completed destinations, checkpoint identities, proof scope, source/consumer reconciliation and delivery limits when established. Do not mark promotion complete solely because the proposed documents exist.
