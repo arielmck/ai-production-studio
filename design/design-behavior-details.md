@@ -63,7 +63,7 @@ consistently rather than alternating among synonyms or casing. When sibling
 concepts are discussed together, use parallel forms so wording differences do
 not create false distinctions.
 
-For Project Proven Solutions Library record types, ordinary prose uses
+For Project Acquired Knowledge Library record types, ordinary prose uses
 `KP`/`KP entry`, `INV`/`INV entry`, and `TECH`/`TECH entry`. If full words are
 genuinely necessary, use only `Known Problems (KP)`, `Investigations (INV)`,
 or `Techniques (TECH)`, with the acronym included every time. For singular grammar, use the acronym form such as `a KP`,
@@ -91,8 +91,8 @@ carries meaning when it does not.
 parallel one.** When new work substantially overlaps an existing user-visible
 capability, whether that capability belongs to Production Studio tooling or to
 the project being built, first inspect what already exists: its current design
-and, where relevant, its code map, proven-solution records, and working
-implementation. Identify what is already solved and what is actually different.
+and, where relevant, its code map, Project Acquired Knowledge Library records,
+and working implementation. Identify what is already solved and what is actually different.
 Prefer reuse or refactoring, and begin a parallel mechanism or fresh
 provider/mechanism research only when the existing capability is insufficient.
 Keep the search targeted rather than searching unrelated history or forcing
@@ -110,8 +110,9 @@ anything an agent's memory holds, ask: if that memory were unavailable, could a
 future agent make a wrong decision, repeat a corrected mistake, redo meaningful
 work, or lose settled work? If so, the knowledge belongs in its existing
 authoritative stable owner, such as the design that governs the behavior, the
-instructions that govern the work, a Project Proven Solutions Library record
-that meets its evidence gate, or the architecture or environment description.
+instructions that govern the work, a Project Acquired Knowledge Library record
+that meets its admission and evidence requirements, or the architecture or
+environment description.
 Memory may keep a pointer to that owner or a convenience copy.
 
 When the user has deliberately postponed related work, its Deferred Work entry
@@ -141,7 +142,7 @@ permitted.
 ## Elements
 
 Elements are recurring concepts the Production Studio uses to keep human
-decisions, proven knowledge, and temporary work in the right kinds of owners.
+decisions, acquired knowledge, and temporary work in the right kinds of owners.
 Foundations defines their purpose and relationship. Their detailed owners define
 their formats, mechanics, thresholds, validation, identifiers, and individual
 records.
@@ -157,47 +158,57 @@ User Agreements record deliberate human/software tradeoffs: a person explicitly 
 
 The reusable User Agreement system is described in AI Production Studio's `design/README.md` → `User Agreements`. Project Template provides the starting UA guidelines and supporting mechanisms for new projects. Each project owns its detailed UA conventions in its own `design/README.md` → `User Agreements`. Actual UAs live beside the applicable authoritative intended behavior. The current approved agreement binds that design until the user deliberately changes or withdraws it; it does not prohibit proposing a better approach.
 
-### Project Proven Solutions Library
+### Project Acquired Knowledge Library
 
-The Project Proven Solutions Library preserves established knowledge that helps
-future coding agents make better decisions, avoid mistakes, reuse what works,
-and avoid unnecessary rediscovery. Future usefulness, not the history or cost
-of acquiring the knowledge, is the reason to preserve it.
+The Project Acquired Knowledge Library preserves what we have learned so future
+coding agents can produce better software faster, within and across projects,
+by making better decisions, avoiding mistakes and unnecessary rediscovery, and
+reusing what works without depending on the user's recollection. Future
+usefulness, not the history or cost of acquiring the knowledge, is the reason
+to preserve it. The reason knowledge was first preserved does not limit its
+future usefulness; evidence determines its established applicability.
 
 The Library is selective permanent knowledge, not a diary or an archive of every
-idea. Preserve evidence and its limits; hypotheses, proposed causes, candidate
-solutions and other unproved material remain outside permanent records.
-Firsthand human experience can provide observed evidence without establishing
-an unproved cause or a general guarantee.
+idea. Useful established findings and partial observations can qualify without
+a proven cause or solution. Preserve evidence and its limits; keep unproved
+candidates in active-work material. Firsthand human experience can provide
+observed evidence without establishing an unproved cause or a general guarantee.
+Preserve knowledge explicitly designated by the user; designation establishes
+the preservation decision, not the truth of a claim.
 
 The Library is the parent Element for three kinds of permanent record.
-Project Template provides the starting Library README. Each project owns its
-inherited `project-proven-solutions-library/README.md` and the records governed
-by it. That README is the governing standard for admission, evidence, format,
-identifiers, scope, routing and lifecycle. Foundations does not duplicate those
-rules. Preserve Studio-wide knowledge where future projects can discover and
-use it; do not assume a project's local operating rules govern another project.
+Project Template is responsible for supplying the starting Library README.
+Each project owns its applicable local README and the records governed by it.
+The canonical local standard is `project-acquired-knowledge-library/README.md`.
+That README governs admission, evidence, format, identifiers, scope, routing and
+lifecycle. Foundations does not duplicate those rules. Preserve Studio-wide
+knowledge where future projects can discover and use it; do not assume a
+project's local operating rules govern another project.
 
 ### KP
 
-A KP preserves a recurring problem, its proven causes and its Proven Solutions
-so future agents can recognize the problem and recover using matching evidence,
-not merely similar symptoms.
+A KP primarily helps future agents avoid repeating known problems, incorrect
+diagnoses and unsuccessful corrections, and quickly recognize actual causes and
+effective corrections. An established problem may qualify before its cause or
+correction is proven; recurrence is not required. Apply prior corrections using
+matching evidence, not merely similar symptoms.
 
 ### INV
 
-An INV preserves established findings, observations and investigative knowledge
-that help future agents understand a question, decide, act, avoid a mistake or
-reuse a method. Ariel may designate knowledge from her own investigations or
-experience. An INV need not establish a winning solution; the value may be in
+An INV primarily helps future agents avoid repeating investigations, eliminated
+explanations and unsuccessful approaches, and benefit from established findings
+and useful investigative methods. Ariel may designate knowledge from her own
+investigations or experience. An investigation need not be complete or establish
+a winning solution for its acquired knowledge to qualify; the value may be in
 what was established or ruled out, how it was established, and where the
 evidence stops. Investigation effort and history are not reasons by themselves
 to preserve knowledge.
 
 ### TECH
 
-A TECH entry preserves a proven, materially valuable, independently reusable
-way of working so future agents can discover it and assess its applicability.
+A TECH entry preserves an effective engineering method so future agents can
+repeat or adapt it, understand why it helps and assess its applicability. One
+demonstrated application may qualify within what its evidence establishes.
 It leads to the fuller evidence when that evidence belongs in another durable
 owner. A research question or INV may establish several distinct useful methods.
 
