@@ -10,8 +10,6 @@ This temporary document preserves the inactive thinking and unresolved alternati
 
 Preserve the preliminary thinking needed for the later deliberate D-080 review without mixing it into current architecture.
 
-## Preliminary design
-
 ## BRAINSTORM - Bounded Knowledge Delivery and Capability Discovery
 
 *Saved preliminary thinking from the September 2026 instruction-capacity and capability-discovery investigation. This material is not authoritative design, a requirement, an implementation instruction, or implementation authorization. Any part may change or be rejected when this subject receives dedicated design. Current architecture is in `architecture.md`.*
