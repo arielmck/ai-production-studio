@@ -70,12 +70,13 @@ or `Techniques (TECH)`, with the acronym included every time. For singular gramm
 `an INV`, or `a TECH entry` rather than inventing a singular
 spelled-out form.
 
-On the first use of the grouping concept within each section, write
-`Investigation Family (groups of related INVs)`. Later uses within that same
-section may say `Investigation Family`.
+For projects that use Investigation Families, on the first use of the grouping
+concept within each section, write `Investigation Family (groups of related INVs)`.
+Later uses within that same section may say `Investigation Family`.
 
-`Cause Case`, `Problem Dimension`, and `Proven Solution` are separate formal
-sub-concepts and keep those exact names and capitalization.
+Where a project uses `Cause Case`, `Problem Dimension`, or `Proven Solution`,
+preserve their distinct meanings and exact names and capitalization. These
+concepts are not mandatory Library record structures for future projects.
 
 Literal schema keys, enum values, identifiers, filenames, `record_type` values,
 relationship values, and other machine-required text retain their exact spelling
@@ -177,8 +178,9 @@ Preserve knowledge explicitly designated by the user; designation establishes
 the preservation decision, not the truth of a claim.
 
 The Library is the parent Element for three kinds of permanent record.
-Project Template is responsible for supplying the starting Library README.
-Each project owns its applicable local README and the records governed by it.
+AI Production Studio has its own Library for knowledge acquired in its work.
+Project Template supplies the starting Library folder and README for future
+projects. Each project owns its local README and the records governed by it.
 The canonical local standard is `project-acquired-knowledge-library/README.md`.
 That README governs admission, evidence, format, identifiers, scope, routing and
 lifecycle. Foundations does not duplicate those rules. Preserve Studio-wide
