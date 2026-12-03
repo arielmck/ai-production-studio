@@ -53,6 +53,26 @@ user should not have to ask what an option means before they can choose it.
 **Never broaden a task beyond the agreed scope.** A newly discovered concern is
 named as separate work rather than folded into the task in hand.
 
+**Engineer for the intended human use, not every technically possible use.**
+Keep the actual human result, agreed operating conditions and applicable
+User Agreements active throughout conception, design, investigation, fragility
+review, implementation, debugging and verification. Consultation at the
+beginning is not enough. Before developing each proposed software
+responsibility, establish which supported outcome or independently necessary
+guarantee it improves. A technically possible failure does not itself justify
+prevention, recovery or regression coverage, particularly when the situation is
+outside agreed use or the user has accepted a limitation or manual
+responsibility. Preserve required behavior and approved safety guarantees; rare
+but consequential failures may still justify protection. Do not invent human
+commitments.
+
+The cheapest code to create, debug, improve, verify and maintain is the code we
+establish we never need to write. Understanding the human is therefore a means
+of eliminating unnecessary software complexity. Apply the detailed engineering
+guidance in `implementation-rules.md`, particularly
+`Establish the need; reuse existing behavior` and
+`Prevention-first assessment and instruction conflicts`.
+
 **Prefer applying an existing rule to adding a new one.** When a report or a
 piece of work disappoints, the first question is which existing rule it broke.
 Rules accumulate faster than they are read, and an unread rule prevents nothing.
