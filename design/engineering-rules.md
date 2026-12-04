@@ -36,6 +36,21 @@ Separate proof needed now from permanent regression protection. Add or maintain 
 
 Establish deterministic correctness without unnecessary human involvement. Ask for human judgment, interaction or accepted manual responsibilities when they are genuinely needed, explaining what the participation will establish. Complete worthwhile machine-reachable preparation first; do not use the human as a repeated retry operator. A project may keep a simple manual check when automating it would cost more than its useful benefit. Verify after the final material change; evidence obtained while repairing something is not automatically acceptance of the repaired result. Reconcile only the directly affected current owners, including documents made inaccurate or incomplete by this work; do not conduct a term-matching cleanup audit. Follow the applicable completion and checkpoint requirements.
 
+## Circuit breakers — stop and rethink
+
+During implementation, debugging and verification, stop the affected approach and reassess as soon as any of these circuit breakers trips:
+
+- 60 minutes of active work on the bounded result without a working, observable result or a meaningful verified working increment.
+- Two ordinary correction attempts have not resolved the same failing outcome, or the next correction would be a second consecutive speculative fix.
+- Two rounds of instrumentation, or two controlled diagnostic probes, have not resolved the material uncertainty they were intended to settle.
+- An isolated or substituted check passes while the required actual path still fails.
+- Two human test runs have been used for the same intended outcome; stop before requesting another. A further run requires a reconsidered verification approach, a genuine remaining human-only question and explicit agreement.
+- Material scope or cost growth, or disproportionate implementation, debugging or proof effort, reaches the existing reassessment boundaries above.
+
+At the threshold, stop more of the same while the work is still in progress. Briefly state which breaker tripped, what is established and what remains unresolved. Reconsider the actual human result and whether it is worth pursuing, the owning cause, assumptions, architecture, what can be removed or reused, human alternatives and the complete remaining engineering and proof cost. Choose a better-supported approach and its cheapest credible evidence, or establish why new evidence makes a specific continuation of the present approach worthwhile. Stop for a genuine unresolved decision or blocker; preserve existing authorization and safety boundaries.
+
+A changed symptom, newly exposed downstream failure, agent change or fresh session does not make the same failing outcome a new incident or reset its attempts. Stop earlier when evidence warrants it. The thresholds require reassessment, not automatic scope reduction, code deletion, a fixed escalation ladder or a new harness. Use ordinary available timing and observed attempts; do not build timers, counters or additional process machinery merely to enforce these breakers.
+
 ## Correct the owner, not the symptom
 
 Establish what failed and the first consequential uncertainty before correcting it. Use existing evidence or the cheapest additional observation that distinguishes plausible explanations; do not reproduce a failure unnecessarily or repeat speculative corrections. If existing evidence already establishes the cause, correct it. If the cause remains uncertain, state what is known and obtain useful evidence rather than adding uninformative fixes. When a correction does not produce its predicted effect, obtain evidence that distinguishes the remaining plausible causes before making another correction. Protect the state the feature depends on: before changing it for diagnosis, identify its consumers and restore required conditions before relying on subsequent proof.
