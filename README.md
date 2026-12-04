@@ -18,6 +18,7 @@ An extremely efficient production studio for creating AI-assisted software produ
 | [`design/architecture.md`](design/architecture.md) | How the Studio's systems relate, their responsibilities and integration contracts. |
 | [`design/project/project-technology-and-environment.md`](design/project/project-technology-and-environment.md) | Established technical facts and necessary configuration or operating knowledge. |
 | [`design/README.md`](design/README.md) | Design workflow, reusable Design systems and local ownership. |
+| [`document-creation/`](document-creation/) | Guidance for designing new documents and groups of files, and for writing Document Anti-Drift sections. |
 | [`document-standards/README.md`](document-standards/README.md) | Document standards and Document Anti-Drift. |
 | [`project-acquired-knowledge-library/README.md`](project-acquired-knowledge-library/README.md) | Local acquired knowledge and its governing conventions. |
 | [`design/evolving-practices/README.md`](design/evolving-practices/README.md) | Evidence-informed practices that may evolve. |
