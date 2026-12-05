@@ -1,6 +1,6 @@
 # INV-001 — Bounded knowledge delivery, standing instructions and repository access — investigation and architectural choices
 
-Evidence through 2026-12-04, including independent final source-compatibility review of the proposed D-080 replacement package; installation and effective adoption are not yet established.
+Evidence through 2026-12-04, including independent final source-compatibility review of the proposed D-080 replacement package, its installation, and the later retirement of Claude's outside-read restriction (see `Installation evidence — 2026-12-04` and `Reconsidering participation categories`); effective adoption is not yet established.
 
 Ariel explicitly designated the investigation findings, decisions, rejected approaches, and unexpected results for durable preservation on 2026-12-04, after sending the final review package to Codex. The intended future use is to understand and reconsider this architecture if it fails to produce excellent engineering, requires repeated patches, or becomes expensive to maintain. Preserve the knowledge that would otherwise have to be rediscovered, including technically successful approaches we chose not to adopt. This is evidence and decision rationale, not an alternative rulebook, installation authorization or a claim that the selected architecture has been proven.
 
@@ -10,6 +10,7 @@ Ariel explicitly designated the investigation findings, decisions, rejected appr
 - An agent can propose an unnecessary mechanism before realizing which governing rule, Design, User Agreement or existing capability it needs. The important distinction is between the earliest consequential engineering decision and the later operation. A check before editing or at commit cannot prevent an earlier incorrect recommendation. A native pointer requiring recognition of every individual applicable rule has the same weakness. Use coherent early consultation and verify its influence on real decisions, not just whether the text was found.
 - Mechanically verifiable structural facts, instruction presence, delivery of a complete relevant passage, and correct application are different levels of evidence. A passing regression, a receipt, an available file, a tool call or a matching phrase does not prove all the others.
 - Provider-native permission features can have unexpected continuing side effects. The examined Codex Windows permission profiles changed real folder ACLs that persisted after the session. This defeated the hoped-for clean, temporary read-only access model. Claude's outside-working-directory restriction blocked representative native file-tool accesses but made representative shell accesses approval-dependent rather than absolutely impossible. Neither is a general privacy guarantee.
+- On native Windows, Claude Code's outside-read restriction (`permissions.blockReadsOutsideWorkingDirectories`) also sends the human every shell command its parser cannot trace, even when every path is inside an authorized folder, because the shell sandbox that would otherwise enforce the block does not run there. In ordinary work it produced 21 approval requests in one day and was retired without replacement (see `Installation evidence — 2026-12-04`). Judge an access control by its cost to authorized work as well as by what it blocks, and test it in the actual platform, mode and ordinary work before relying on it.
 - Prefer elimination of the need for broad discovery: the Projects Registry and explicitly authorized roots remove the need to enumerate Projects. Filters applied to a broad traversal do not establish that the unauthorized directory was never accessed. Participation is eligibility, not permission. Do not investigate or test the actual human-only folder.
 - Do not let compatibility with the mature AutoHotkey pilot define the best future architecture. Conversely, do not discard useful local safeguards or settle for superficial AutoHotkey compatibility. These are two valuable, separate engineering objectives.
 
@@ -240,4 +241,37 @@ Confirmed cause: `permissions.blockReadsOutsideWorkingDirectories: true`. In the
 
 December 4, 2026 — Ariel withdrew the outside-read restriction because its demonstrated interruption cost was disproportionate to the remaining access risk. The Projects Registry and existing authorization instructions govern future portfolio participation and individual task scope. The human-only folder has been relocated. Ariel accepts the remaining risk of agent noncompliance rather than introducing another permission system. A write restriction was considered but rejected because it would duplicate participation maintenance, restrict legitimate configuration work and leave shell-mediated edits unprotected. Verify restored ordinary permission behavior and continued access-boundary compliance through representative future work.
 
+December 4, 2026 — retirement installed, and the evidence for reconsidering it. The restriction was adopted because Claude repeatedly searched from the Projects folder despite explicit instructions (section 6), and because investigations across a 20–50-project portfolio could revise Independent projects that should keep their older conventions. Ariel authorized its retirement on December 4. The same day Claude removed only the restriction's line from global `settings.json`; a copy of the result showed 78 lines instead of 79 with every other setting unchanged, and the records were reconciled in AI Production Studio `b44e691` and AutoHotkey `9daaf7b`. The change applies only to sessions started afterwards: Claude Code's documentation says that removing the key mid-session leaves the block in force in running sessions. Installation is therefore recorded, but the restored behavior is not yet verified.
+
+Compliance evidence: in the records of Claude sessions started in AutoHotkey, five accesses went beyond the Participating projects between November 4 and December 2. These were two searches rooted at the Projects folder (November 4, and December 2 at 19:16 UTC), one `find` across it with an exclusion pattern (about November 23), one read-only search into `2hearforreal` (November 11, not repeated after Ariel's correction) and reads of the configuration-backup repository (November 9, 13 and 24). All were reads, and all preceded the registry and named-root rule (December 2, 20:17 UTC). None occurred in the seven sessions between then and the restriction taking effect on December 4, and no record shows a Claude file-tool edit of a non-Participating project. Limits: only sessions started in AutoHotkey were searched, Codex's session records were not readable, and the clean period is two days.
+
+Documented provider behavior, from Anthropic's Claude Code documentation consulted on December 4 through a documentation-research delegate (some passages came from page summaries rather than verbatim text): a Bash command the shell parser cannot trace "prompts you even in auto mode and `bypassPermissions` mode", even when it names no path outside the working directories, unless it runs in the sandbox; and "The sandbox runs on macOS, Linux, and WSL2. On native Windows, Claude Code runs commands unsandboxed." No documented setting keeps the native file-tool refusal on native Windows without these prompts. This confirms the behavior relayed earlier in Ariel's instruction.
+
+Alternatives considered and not adopted:
+
+- **Write restriction** (`permissions.blockWritesOutsideWorkingDirectories`): documented to make Write, Edit and NotebookEdit refuse paths outside the working directories in every mode, apart from plan files, the scratchpad, a background session's `tmp` directory and this project's auto-memory `.md` files; it refuses settings files everywhere and does not limit shell commands. Using it would require `additionalDirectories` to mirror the Participating list, and global instruction files are not listed as exempt. Rejected for the reasons in the previous passage.
+- **Keeping the read restriction with `permissions.denyInsteadOfPrompting`**: prompts become automatic refusals, so read protection remains without interruption, but legitimate untraceable commands fail and edits remain unguarded.
+- **Path deny rules for each Independent project**: deterministic for file tools, but in user settings they would also block Ariel's direct work in that project, and in each Participating project's settings they would duplicate the participation list.
+- **Auto-mode prose rules** (`autoMode.soft_deny` or `hard_deny`): classifier judgment rather than a guarantee; the classifier trusts only the working directory by default, so the rules would need their own copy of the Participating list and could block legitimate commits in declared repositories.
+- **A status line in each Independent project's `CLAUDE.md`**: a directory listed in `additionalDirectories` never has its `CLAUDE.md` loaded, so sessions started elsewhere would not see it.
+- **Claude Code's shell sandbox**: unavailable on native Windows.
+
+Do not re-adopt any of these without new evidence that the protection's benefit justifies its full cost.
+
 Not yet established: fresh-session native presence for either agent, timely complete consultation and correct application in ordinary work, and ordinary permission behavior after the outside-read restriction's removal. D-080 holds these remaining conditions.
+
+## Reconsidering participation categories
+
+Added on December 4, 2026 at Ariel's direction. The Projects Registry's current Participating, Independent and Future categories are intended to serve the 20–50-project portfolio. If future experience establishes a need for finer distinctions or a change in their meaning, the principal locations to reconcile are:
+
+- `ai-production-studio/production-studio-projects-registry.md`
+- `ai-production-studio/design/architecture.md`
+- `C:\Users\ariel\.claude\CLAUDE.md`
+- `C:\Users\ariel\.codex\AGENTS.md`
+- `ChatGPT-Project-Source-Production-Studio-Fast-Track.md` (ChatGPT-owned)
+
+If the refinement changes technical access configuration, also reconcile the applicable provider settings and Studio's `design/project/project-technology-and-environment.md`. If it changes project creation, participation transitions or retirement, reconcile the applicable integrated New Project design when established.
+
+Inspect directly affected inherited instructions, native instruction carriers, software consumers, checks and current completion records. Reconcile only those whose responsibilities or factual claims actually change. Preserve accurate historical evidence.
+
+This is future reconsideration guidance, not authorization to introduce finer categories, another registry, synchronization or permission machinery today.

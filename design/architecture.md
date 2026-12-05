@@ -16,6 +16,8 @@ AI Production Studio owns the shared methodology and engineering guidance. Proje
 
 The human-maintained `../production-studio-projects-registry.md` owns project names, Standards Participation and port assignments. Local and GitHub names can differ; establish repository identity from authorized repository information. Consult the registry to select relevant authorized repositories rather than enumerate a parent directory. Participation is eligibility, not access permission. The special-purpose configuration-backup repository is a human-recovery component, excluded from ordinary portfolio investigations.
 
+The current Participating, Independent and Future categories serve the intended portfolio without requiring duplicate participation records. If future experience establishes a need for finer distinctions, revise the Projects Registry and reconcile its affected consumers at that time. Ordinary project status changes belong in the registry alone. Participation eligibility remains distinct from individual task authorization.
+
 ### Permanent project ports
 
 Every project deliberately occupying a normal Development Environment position has one permanent unique localhost port, even when it runs no development server. An unnumbered utility used only through a separate command needs no port until it is deliberately put into a Station. Once assigned, a port is never reassigned. Ariel assigns and reviews ports in the registry; agents ask her for an unsupplied assignment rather than choose one. The registry owns the reserved and ordinary ranges. Each participating project with an assigned port records only that number in its root `Port-Durable-Unique-Never-Reused.txt`, the agent-visible durable assignment.
