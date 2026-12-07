@@ -441,8 +441,8 @@ and the Library's TECH admission.
   which memory never does. Examples from the September 2026 memory index: long
   Bash heredocs failing, `/Switch` arguments run from Bash, AutoHotkey
   validation needing `Start-Process`, probes needing DPI awareness, and
-  `Get-Process` listing one window per application. `D-050` owns the existing
-  memory review.
+  `Get-Process` listing one window per application. The one-time memory review
+  formerly owned by `D-050` was completed on 2026-12-07.
 - Before depending on any hook, verify the documented behavior on the installed
   Codex (`codex-cli 0.154.0-alpha.6.2` in September 2026) and in both agents'
   VS Code integrations.
