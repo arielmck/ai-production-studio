@@ -2,9 +2,9 @@
 
 ## Document Anti-Drift
 
-This README governs acquired engineering knowledge in KP, INV and TECH entries; consult it and `document-standards/README.md` before proposing or making changes. Keep current behavior and User Agreements in Design, operating rules, technology configuration and code navigation with their proper owners, postponed work in Deferred Work, and unproved candidates in active-work material. Change these conventions only through authorized work; preserve valuable learning, evidence limits, human designations, valid references and applicable safeguards. Respect destination permissions.
+This README governs acquired engineering knowledge in KP, INV, TECH and AP entries; consult it and `document-standards/README.md` before proposing or making changes. Keep current behavior and User Agreements in Design, operating rules, technology configuration and code navigation with their proper owners, postponed work in Deferred Work, and unproved candidates in active-work material. Change these conventions only through authorized work; preserve valuable learning, evidence limits, human designations, valid references and applicable safeguards. Respect destination permissions.
 
-**Preserve existing entries:** Even an explicit request to add to or revise a KP, INV or TECH does not authorize summarizing, condensing or removing established information, whether or not disclosed. Preserve existing technical detail, reasoning, failed and successful approaches, evidence and limits outside the specifically authorized change.
+**Preserve existing entries:** Even an explicit request to add to or revise a KP, INV, TECH or AP does not authorize summarizing, condensing or removing established information, whether or not disclosed. Preserve existing technical detail, reasoning, failed and successful approaches, evidence and limits outside the specifically authorized change.
 
 Individual entries use this shared boundary rather than repeating Document Anti-Drift.
 
@@ -22,13 +22,15 @@ Preserve knowledge explicitly designated by the user without re-qualifying its u
 
 Keep acquired findings about technologies, their behavior, limitations and failed approaches in the Library when useful; current technology choices, configuration and operating requirements belong in their established owners. Do not create a development diary, substitute retrospective, code inventory or duplicate knowledge owner.
 
-## KP, INV and TECH
+## KP, INV, TECH and AP
 
 Choose the kind that best expresses the entry's principal benefit, without restricting its other uses.
 
 - **KP:** Primarily avoid repeating known problems, incorrect diagnoses and unsuccessful corrections; also recognize actual causes and reach effective corrections quickly. Name the recognizable problem, not a suspected cause. Distinguish lookalike problems by their triggers, evidence and first failure points where known. An established problem may qualify before its cause or correction is proven.
 - **INV:** Primarily avoid repeating investigations, eliminated explanations and unsuccessful approaches; also benefit quickly from established discoveries and effective approaches. Preserve useful findings, reasons and investigative methods; no winning solution or completed investigation is required.
 - **TECH:** Repeat or adapt effective engineering methods. Preserve the demonstrated method, why it helps, practical details and its limits. One demonstrated application may qualify within what its evidence establishes.
+
+- **AP:** Recognize and prevent recurring problems in how agents conduct engineering work. AP is specific to the AI Production Studio Library; other project Libraries and Project Template retain their existing record types. Name the recognizable agent behavior first, with a short familiar description in parentheses when useful. Begin with the decision-time signs and the applicable prevention learning. Include ChatGPT, Claude and Codex when the evidence qualifies; no agent or user is responsible for remembering the relevant entry on another agent's behalf. Engineering Rules owns binding conduct, Foundations the enduring principles, EP-001 changing capability, routing and collaboration interpretation, INV detailed investigation evidence, and TECH demonstrated engineering methods. Cross-reference those owners rather than duplicating their responsibilities.
 
 Organize learning around the future decisions it can improve, not the chronology or boundaries of the original work. Group findings that are valuable together; separate or cross-reference them when independent discovery or use benefits. A separate TECH for a method in an INV earns its place only when it adds independent value.
 
@@ -56,9 +58,11 @@ Current Scope and Purpose, Design, complete applicable User Agreements, engineer
 
 Reassess applicability when relevant conditions change; revalidate affected assumptions, not unrelated proof. For selective code recovery, inspect the verified checkpoint and overlapping changes, preserve unrelated work and obtain applicable product-change authorization. Never roll back an entire repository merely to recover one behavior.
 
+For AP, record an occurrence when it adds a new recognizable sign, recurs after a prevention change, or demonstrates a prevention approach working or failing. Preserve meaningful prior prevention, the result, who recognized the problem, when relative to the unnecessary work, and what prompted recognition, where supported. Distinguish first recognition from a later intervention, and distinguish actual observation, attributed reports and inference. A compact tally of the qualifying recorded cases may be kept inside the entry; it is not exhaustive coverage or a failure rate. Do not create a separate tracker, compulsory occurrence report, automated counter or compliance system. Use the shared need/economics and repeated-practice-failure decision points to consult pertinent APs; do not load the whole Library. AP evidence does not create another authorization boundary or a new engineering obligation.
+
 ## Identity and sharing
 
-Give entries stable project-local IDs (`KP-001`, `INV-001`, `TECH-001`) and descriptive filenames. Check existing IDs and relevant Library Git history before assignment; never reuse an ID for different knowledge. Preserve referenced identities and aliases; add sub-identifiers only when useful. Cross-project references identify the owning repository and entry. No mandatory family grammar, relationship values, migration fields or manual index.
+Give entries stable project-local IDs (`KP-001`, `INV-001`, `TECH-001`, or Studio-only `AP-001`) and descriptive filenames. Check existing IDs and relevant Library Git history before assignment; never reuse an ID for different knowledge. Preserve referenced identities and aliases; add sub-identifiers only when useful. Cross-project references identify the owning repository and entry. No mandatory family grammar, relationship values, migration fields or manual index.
 
 Distinguish technical applicability from sharing permission. Keep records in their owning project. Within authorized cross-project work, consider relevant knowledge without requiring a separate sharing label; honor existing sharing restrictions, including legacy scope. State restrictions in the entry. This grants no additional access or disclosure permission. Preserve actionable findings without credentials, unnecessary sensitive information, raw private transcripts or unauthorized external data.
 
