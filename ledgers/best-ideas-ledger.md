@@ -76,6 +76,14 @@ Create, revise, combine or remove entries only when Ariel explicitly requests or
 
 **Source/evidence:** Originated in AutoHotkey CBI-005, CBI-010 and CBI-011. D-083 transfer and visible-opening evidence distinguished successful consequential work from secondary results; the pilot's stale-runtime and wrong-desktop investigations exposed invalid proof; the human-testing experience and accepted manual boundaries informed the attention tradeoff. The future guidance was selected through the Proof and Debugging promotion's independent conceptual and technical assessments. See the Pilot-to-Portfolio Review and Promotion Ledger topic for the installed owners and evidence limits. These observations support the design direction; cross-project effectiveness and measured savings remain unestablished.
 
+### BI-006 — Evaluate the full lifetime cost of engineering choices
+
+**Idea:** Compare alternative ways of achieving the intended result by their complete lifetime cost and value, including implementation, debugging, verification, documentation, maintenance, human attention and adaptation as technologies evolve. Consider eliminating responsibilities, reusing existing capabilities and accepting reasonable human involvement rather than automatically building software.
+
+**Value:** This enables us to choose fundamentally better designs before investing in unnecessary machinery. The objective is excellent software produced economically, not merely fewer lines of code.
+
+**Source/evidence:** AutoHotkey CBI-006; the D-083 manual VS Code Open-button decision; the engineering-economics and disproportionate-growth cases preserved in Studio AP-001 and EP-001, including the November 18, 2026 ERR-DEV-08/18 implementation reassessment. Current Studio Engineering Rules, particularly Engineering economics, own the operative requirements. AutoHotkey and Project Template already route agents to this shared authority. BI-018 separately preserves the principle of engineering circuit breakers. Reliable application and measured cross-project savings remain unestablished.
+
 ### BI-013 — Project Acquired Knowledge Library
 
 **Idea:** Preserve acquired engineering knowledge in three complementary record types: KP to avoid repeating known problems, incorrect diagnoses and unsuccessful corrections; INV to avoid repeating investigations and benefit from established discoveries; and TECH to repeat or adapt effective engineering methods. Preserve useful learning, reasoning, evidence and applicability limits without requiring every investigation to reach a proven solution. Each project owns its Library and acquired knowledge.
