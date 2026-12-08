@@ -24,7 +24,7 @@ The current consumers are the human, ChatGPT, Claude Code and Codex. Claude Code
 
 ChatGPT repository retrieval has been demonstrated against committed pushed revisions of `arielmck/autohotkey-menu`, `arielmck/ai-production-studio` and `arielmck/project-template`. It does not establish unpushed files, local configuration or access to additional repositories; establish actual authorized access when needed. ChatGPT's own interaction modes and Project Sources are configured within ChatGPT, outside the repositories.
 
-`INV-010A` records the then-current Codex documentation of `project_doc_max_bytes` with a 32 KiB default; whether the limit applies per file or to a combined chain is unverified. The existing 24,576-byte Studio budget is a policy, not that provider limit. Its enforcing AutoHotkey check totals global Codex `AGENTS.md`, AutoHotkey `AGENTS.md` and `how-we-work/work-block-instructions.md`. The authority and native-route checks establish structural availability, not consultation or application. See `../architecture.md` for the logical contract. Claude's delivered context is measured separately.
+`INV-010A` records the then-current Codex documentation of `project_doc_max_bytes` with a 32 KiB default; whether the limit applies per file or to a combined chain is unverified. The existing 24,576-byte Studio budget is a policy, not that provider limit. Its enforcing AutoHotkey check totals global Codex `AGENTS.md` and AutoHotkey `AGENTS.md`. The authority and native-route checks establish structural availability, not consultation or application. See `../architecture.md` for the logical contract. Claude's delivered context is measured separately.
 
 ## Development Environment
 
