@@ -28,7 +28,7 @@ Provide concise planning views, related-entry searches and progressively fuller 
 
 Begin work only when the user activates an entry or an expressly agreed activation condition is met. Read the complete entry and explore the actual objective rather than treating its accumulated wording as a specification. Preserve established human decisions and applicable constraints unless deliberately reconsidered.
 
-Once the objective is understood, establish the agreed scope and observable `Done when` before implementation. Update the completion condition if the agreed scope changes.
+Activation may begin authorized exploration before the actual objective is understood. Establish what the work is trying to accomplish, whether it is worthwhile, and its boundaries. Where necessary, discuss the intended human usefulness with the user, consult relevant coding agents about how they would use or apply the result, and investigate supporting evidence. A Done when may be recorded when the thought is first captured if its actual objective is already understood, but do not require or invent one merely to create or activate an entry. Once the objective is understood during activated work, establish the agreed scope and record or confirm an observable Done when covering the complete intended result before implementation or declaring the work complete. Update the completion condition if the agreed scope changes.
 
 Aim to finish activated work completely. If the user deliberately postpones it again, preserve the completed work, evidence, decisions, remaining questions, dependencies, relevant state and any established completion condition needed to return without unnecessary reconstruction.
 
