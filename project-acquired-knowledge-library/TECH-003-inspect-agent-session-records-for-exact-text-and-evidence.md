@@ -1,6 +1,6 @@
 # TECH-003 — Inspect agent session records for exact text and evidence
 
-Use an existing authorized agent session record to recover exact user-supplied material, establish which instructions or actions were recorded, or measure a specific engineering or closeout question. Avoid retyping large files, asking the human to save a document again, starting a session solely to collect text-presence evidence, or building new instrumentation when the existing record supplies the needed fact. This technique is not permission to search private conversations, other projects, native configuration or unrelated files. Restrict each read to the authorized project and session; preserve findings rather than raw private transcripts. Respect native refusals and the current access boundary.
+Use an existing authorized agent session record to recover exact user-supplied material, establish which instructions or actions were recorded, or measure a specific engineering or closeout question. Avoid retyping large files, asking the human to save a document again, starting a session solely to collect text-presence evidence, or building new instrumentation when the existing record supplies the needed fact. This technique is not permission to search private conversations, other projects, native configuration or unrelated files. Restrict each read to the authorized project and session; preserve findings rather than raw private transcripts. Respect native refusals and the current access boundary. When the exact supplied replacement or reviewed Design is already available, compare those artifacts directly; do not retrieve a session merely to establish their identity.
 
 ## Exact supplied material in Claude Code
 
@@ -25,6 +25,27 @@ The original helper read the CLI JSON `duration_ms` and `duration_api_ms` values
 ## Establish the claim from the artifact it left
 
 When a material completion or historical claim is uncertain, use the actual authorized commit, log, session record or archived file and its relevant time, not the agent's narrative alone. On August 24, 2026, a Codex Handoff report's live-proof claim was supported by AutoHotkey diagnostic logs and archived review-file timestamps, while the same investigation found stale sibling Design wording and a wrong stage citation. On August 31 a transfer log dated a send at 13:35:27 and identified a destination conversation whose user message nine minutes later established that the transferred file had become stale. In the August 2026 investigation, `%TEMP%` Handoff artifacts survived more than a week. This is observed availability, not a retention promise. Source records can distinguish actual event sequence from later inference. AutoHotkey's local maps and ERR-WARN rules own the actual artifact locations and privacy limits; do not treat a historical log name or absence of a log as universal proof.
+
+## Establish exact replacement-payload identity before semantic review
+
+When a supplied Design carries complete replacement files and expected identities, compare the actual authorized destination with the reviewed base; extract each proposed payload and compare its Git blob hash or raw-byte SHA-256 with the manifest. Compare extracts between Design versions **and diff the complete Designs**: unchanged payloads do not establish unchanged permissions, ledger units, proof or installation order. Then review material changes against their actual governing sources and consumers, reusing earlier review only within unchanged inputs and established coverage. Hashes prove byte identity, not correctness, semantic preservation, authorization, installation or actual application. Use this technique when exact-artifact comparison earns its cost; no mandatory manifest or extraction system follows.
+
+**Worked example, December 11, 2026.** Claude used the following Git Bash technique for CBI-007/CBI-019 v13/v14. It assumes the actual package has unique `### R07 `-style headings, complete payloads enclosed by four-backtick fences, no intervening standalone four-backtick line within the payload, and the intended LF final newline. Verify the format and exact authorized paths first. `$DESIGN` is the supplied Design, `$LIVE` the baseline file and `$W` an authorized temporary directory. Check extraction success and the expected complete nonempty payload before accepting the manifest comparison.
+
+```bash
+extract() { awk -v id="$2" 'index($0,"### "id" ")==1{f=1;next} f&&/^````/&&!b{b=1;next} f&&b&&/^````$/{exit} f&&b{print}' "$1"; }
+split() { sed 's/\([.;:]\) \([A-Z`(*]\)/\1\n\2/g'; }
+extract "$DESIGN" R07 > "$W/R07"
+git hash-object "$W/R07"
+cmp -s "$W/R07.new" "$W/R07.old"
+diff -u <(split < "$LIVE") <(extract "$DESIGN" R07 | split)
+```
+
+Compare the hash to the reviewed manifest; `cmp` assumes both versioned extracts already exist and distinguishes an ordinary difference from a comparison error. The sentence-split view helps reading, not exact comparison or semantic proof. Inspect actual source diffs and changes outside the payloads. Use a simpler authorized exact-byte method, including Python, when suitable. These are example commands, not permission to bypass shell restrictions or a requirement for a permanent script. Remove the exact temporary extracts when done.
+
+**Avoid observed traps.** `in` is reserved awk syntax, not a variable name: Claude's first v14 extraction produced an empty output (Git empty-blob hash `e69de29…`). A failed command and the hash of its redirected empty output are not successful extraction. In the observed Git Bash environment, `git diff` with `<(...)` failed with `Could not access '/proc/.../fd/63'`; `diff -u` worked. Do not generalize to ordinary Git diff. For physical line endings use direct byte inspection; AutoHotkey TECH-018 preserves the false CRLF result from `grep -c $'\r'` and demonstrated alternatives.
+
+**Evidence:** Claude's December 11 memory `review-a-design-payload-by-hash` and subsequent report describe the v13/v14 reviews, the two tool failures, and the successful installation comparison of 16 repository payloads and two native texts using Python. ChatGPT independently established the exact v14 artifact and committed repository identities; a local check of the supplied R07 with the extractor above produced reviewed blob `5199835d2ffce8612d6657498488a46db895d896`. A separate local awk check confirmed the `in` syntax error. These local checks do not establish new Windows Git Bash proof or arbitrary package-format support. The useful result is trustworthy identity-first semantic review, not a new review stage.
 
 **Limits:** Session layouts, fields, native loading and retention can change. Claude's ordinary cleanup can remove records; Codex retention differs. Confirm the actual supported current format and authorized availability. This technique does not recover missing private evidence, prove complete semantic application, authorize a new instrumentation system, or make historical claims more certain than their sources.
 
