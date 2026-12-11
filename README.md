@@ -20,7 +20,8 @@ An extremely efficient production studio for creating AI-assisted software produ
 | [`design/README.md`](design/README.md) | Design workflow, reusable Design systems and local ownership. |
 | [`document-creation/`](document-creation/) | Guidance for designing new documents and groups of files, and for writing Document Anti-Drift sections. |
 | [`document-standards/README.md`](document-standards/README.md) | Document standards and Document Anti-Drift. |
-| [`project-acquired-knowledge-library/README.md`](project-acquired-knowledge-library/README.md) | Local acquired knowledge and its governing conventions. |
+| [`project-acquired-knowledge-library/README.md`](project-acquired-knowledge-library/README.md) | Acquired engineering knowledge, including Studio APs, and its governing conventions. |
+| [`document-standards/timely-engineering-approaches-to-reuse-or-beat-document-standard.md`](document-standards/timely-engineering-approaches-to-reuse-or-beat-document-standard.md) | Shared standard for discovering worthwhile engineering at the decision it can improve. |
 | [`design/evolving-practices/README.md`](design/evolving-practices/README.md) | Evidence-informed practices that may evolve. |
 | [`ledgers/README.md`](ledgers/README.md) | Review, promotion and accepted idea records. |
 | [`production-studio-projects-registry.md`](production-studio-projects-registry.md) | Project participation, repository selection and permanent port assignments. |

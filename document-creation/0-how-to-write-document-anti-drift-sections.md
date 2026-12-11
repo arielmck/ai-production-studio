@@ -35,7 +35,7 @@ Write the Contents part first, then the Changes part. Follow the README's brevit
 ## What to keep out
 
 - **Rules absent from the governing standard.** Document Anti-Drift summarizes the standard; it does not independently create policy.
-- **Incident history and justification.** "Because an agent once added…" belongs in an investigation, retrospective, or work record, not the reusable opening.
+- **Incident history and justification.** "Because an agent once added…" belongs in an appropriate knowledge, investigation or working record, not the reusable opening.
 - **Temporary or project-specific identifiers.** Avoid work-item numbers, dates, and current tool or product versions. The document standard's own path is appropriate.
 - **Vague boundaries on their own,** such as "keep unrelated material elsewhere". Name the kinds of content that are easily misplaced, and identify their owners. Necessary technical detail may still require a contextual judgment about whether it is needed.
 - **Wording copied indiscriminately from another document standard.** Different standards govern documents with different purposes and lifecycles.
@@ -71,7 +71,7 @@ These examples illustrate different writing patterns. The applicable standard ow
 | --- | --- | --- |
 | Restricted structure | Scope and Purpose | Exactly four sections in order: `Document Anti-Drift`, `Scope and Purpose`, `North Star`, `Anti-Drift` (Agent Anti-Drift). Changes only at the user's explicit request for that file. |
 | Fixed factual structure | Project Technology and Environment | Seven prescribed sections in order, including both prescribed Anti-Drift sections; preserve verified facts and exact reader contracts; after initial setup, specific changes require the user's express approval. |
-| User-designated retrospective | Design Retrospective | Name owned findings and exclusions; normally create and populate at project completion, with earlier creation or additions only at the user's explicit authorization. Agents do not initiate retrospective work during ordinary development, including journey completion. Preserve established findings and follow the standard's authorized correction and structural rules. |
+| Progressively refined engineering discovery | Timely Engineering Approaches to Reuse or Beat | Define recognition cues, connections and source routes, not a competing corpus. Create and refine within authorized work under the shared standard; preserve unique useful knowledge in its appropriate owner before removing or condensing cues. |
 | User-designated reuse review | Project Retrospective Reuse Considerations | Name owned reuse candidates and exclusions; create for a user-designated review near project completion after the relevant work demonstrably works. Do not add or evaluate candidates during ordinary work or journey completion. Preserve evidence, limitations and decisions; follow the standard's separately authorized correction and structural rules. |
 | Change-coupled registry | Project ERR-WARN Identifier Registry | Tie revision to the authorized change the registry records or a specifically authorized correction; preserve identifier meanings and the historical spellings and reader-sensitive structures required by the standard. |
 | Living design and navigation | Intended Behavior, Agent Code Map (optional) | Name content and exclusions, allow the defined lifecycle, protect needed technical detail, and distinguish lasting requirements from guidance that may change. |
