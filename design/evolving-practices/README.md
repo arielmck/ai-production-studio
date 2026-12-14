@@ -9,7 +9,7 @@ for a long time, or indefinitely.
 
 This is a provisional first version. Its future usefulness and place, including
 whether it should survive, will be considered under Discovering and Harnessing
-AI's Potential, deferred as D-099 in the AutoHotkey Deferred Work ledger
+AI's Potential, recorded as D-099 in the AutoHotkey Deferred Work ledger
 (`C:\Users\ariel\Projects\1AutoHotkey\ledgers\deferred-work-ledger.md`).
 
 ## Identity and naming
