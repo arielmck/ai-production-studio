@@ -37,3 +37,23 @@ Binding instructions that govern other work must reach agents through their appl
 Before deleting any entry, whether completed or deliberately retired, harvest information with continuing value into its existing permanent owners and reconcile references that would otherwise become misleading. Follow applicable permissions and commit requirements. Verify the complete agreed result before claiming completion. Delete an entry after completion, or when the user explicitly decides to retire it without completing the work. Do not describe retirement as verified completion.
 
 A genuinely separate offshoot may become a new entry at the user's direction. Uncertain or low-priority ideas may remain postponed indefinitely. No routine grooming or independent ledger cleanup is required.
+
+## Deferred: D-001 — Harnessing mathematics and mathematical optimization
+
+Explore how mathematics could reveal better choices or a better question. In ACAP-001 the additional six hypothetical minutes might buy a missing guarantee. What else could be discovered by varying constraints, changing the design or using mathematics during preparation? Keep real obligations and full costs visible.
+
+## Deferred: D-002 — Discovering stories in the same visual material
+
+Explore ACAP-002. How could an agent find different stories in one collection? Could placing a photograph in a different sequence change the appeal of the photograph itself? Distinguish an individual response from an explanation that still needs evidence.
+
+## Deferred: D-003 — Eliminating human information retrieval and transfer
+
+Explore ACAP-003 beyond the adopted GitHub example. What responsibilities could disappear if an agent could obtain sufficiently complete, current information directly from an authorized source? Where does the person still supply essential judgment?
+
+## Deferred: D-004 — Learning preferences through choices
+
+Explore ACAP-004. Could an agent infer a useful preference from examples, predict unfamiliar choices and learn from an unexpected answer? Consider how the comparison itself could influence the result and what the person might discover in the process.
+
+## Deferred: D-005 — Recognizing changes that are hard to see as they happen
+
+Explore ACAP-005. What can an agent help someone discover about changing interests, skill or judgment over time? How might it distinguish genuine change from changes in opportunity or in what was recorded? Photography is one starting point.

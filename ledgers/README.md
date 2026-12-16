@@ -8,6 +8,10 @@ This README owns navigation to Studio-wide ledgers and identifies their respecti
 
 This directory contains Studio-wide knowledge and review ledgers and AI Production Studio's own Deferred Work Ledger. Each ledger defines its own purpose, contents, authority and lifecycle.
 
+## Agent Capabilities Ledger
+
+[Agent Capabilities Ledger (ACAP)](agent-capabilities-ledger.md) preserves opportunities for discovery, experience and mastery across engineering and Ariel’s personal interests. Start here for an exploration. For individual agent strengths and collaboration see [EP-001](../design/evolving-practices/EP-001/EP-001.md).
+
 ## Best Ideas Ledger
 
 `best-ideas-ledger.md` preserves our accepted Best Ideas and their value to the Production Studio, refined through experience across successive projects.

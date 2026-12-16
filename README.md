@@ -23,7 +23,7 @@ An extremely efficient production studio for creating AI-assisted software produ
 | [`project-acquired-knowledge-library/README.md`](project-acquired-knowledge-library/README.md) | Acquired engineering knowledge, including Studio APs, and its governing conventions. |
 | [`document-standards/timely-engineering-approaches-to-reuse-or-beat-document-standard.md`](document-standards/timely-engineering-approaches-to-reuse-or-beat-document-standard.md) | Shared standard for discovering worthwhile engineering at the decision it can improve. |
 | [`design/evolving-practices/README.md`](design/evolving-practices/README.md) | Evidence-informed practices that may evolve. |
-| [`ledgers/README.md`](ledgers/README.md) | Review, promotion and accepted idea records. |
+| [`ledgers/README.md`](ledgers/README.md) | Agent capabilities and exploration (ACAP), accepted ideas, review, promotion and Studio Deferred Work. |
 | [`production-studio-projects-registry.md`](production-studio-projects-registry.md) | Project participation, repository selection and permanent port assignments. |
 
 Project and journey Design use `design/project/` and `design/journeys/`. Project Template provides the reusable starting foundation for new projects; each project owns its local product and Design. Architecture describes the related components and their responsibilities. The links above are navigation, not evidence of automatic instruction delivery or permission to edit a destination.

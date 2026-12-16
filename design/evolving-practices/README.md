@@ -7,10 +7,11 @@ expected to change as evidence, AI agents, tools, and the industry change. It
 is not permanent policy, and it is not Deferred Work. It may stay provisional
 for a long time, or indefinitely.
 
-This is a provisional first version. Its future usefulness and place, including
-whether it should survive, will be considered under Discovering and Harnessing
-AI's Potential, recorded as D-099 in the AutoHotkey Deferred Work ledger
-(`C:\Users\ariel\Projects\1AutoHotkey\ledgers\deferred-work-ledger.md`).
+[EP-001 — AI Agent Capability, Routing, and Collaboration](EP-001/EP-001.md)
+keeps the current understanding of individual agent strengths, limitations
+and useful combinations. Its selected cases show what made an exceptional
+result possible and when the same approach might fail. Its guidance remains
+provisional.
 
 ## Identity and naming
 
