@@ -36,6 +36,8 @@ Each entry contains:
 
 **Source/evidence:** Identify the experience, observations or authoritative records supporting the idea.
 
+When the Studio’s Engineering Rules cover an insight in full, add a separate line beginning `**Recognition — Already incorporated into Engineering Rules:**`. For partial coverage, use `**Recognition — Partially incorporated into Engineering Rules:**` and say which part the rules cover. In either case, name the relevant sections on that line. Omit the line if neither applies.
+
 Include additional information, such as a possible destination, only when it adds meaningful value.
 
 ## Evolution and Review
