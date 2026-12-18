@@ -57,3 +57,13 @@ Explore ACAP-004. Could an agent infer a useful preference from examples, predic
 ## Deferred: D-005 — Recognizing changes that are hard to see as they happen
 
 Explore ACAP-005. What can an agent help someone discover about changing interests, skill or judgment over time? How might it distinguish genuine change from changes in opportunity or in what was recorded? Photography is one starting point.
+
+## Deferred: D-006 — Can we retire the issue chart without sacrificing engineering quality?
+
+Ariel chose the Fast Track §§4–5 trial on December 18, 2026. She expects to need it for at least a couple of months. Activate only at her request.
+
+Without the chart, would every issue and decision, including rejected work, survive revision? Who caught what, and when? Separate the chart’s contribution from independent searches and an equally careful second look.
+
+Assess the one-time design effort separately. In ordinary use, did clearer decisions, less rereading and fewer avoidable questions or corrections for Ariel justify the effort of building, updating and reviewing each chart, even when it revealed no new defect?
+
+If retained, record when to reconsider. On retirement preserve useful evidence, reconcile Fast Track, EP-001 and dependent guidance, and keep the underlying checks.
