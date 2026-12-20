@@ -33,6 +33,10 @@ Adequate rules and prior lessons have repeatedly existed without shaping the dec
 
 In ChatGPT’s separate check on a copy, removing an operative safeguard still left a text search passing because the evaluation instructions repeated it. Check what reaches the person or agent before the decision. The experiment exposed a limit of that check, not a live failure. The revised approach remains unproved.
 
+**December 20, 2026 · A reviewer’s corrections can add work or lose an agreed result.** During the AutoHotkey conversation numbering chart review, Claude reported applying the scope test to the chart while overlooking additions in its own corrections. The shared rules and an earlier memory reminder were already in place. After Ariel requested further checks, Claude withdrew two unnecessary suggestions, adding the reviewed file’s location to a naming failure notice and putting a cost forecast in the chart.
+
+In the same review Claude proposed keeping automatic prefix restoration, assuming Ariel would leave the prefix intact. ChatGPT challenged that assumption. Ariel confirmed she could delete it accidentally. Restoring it would override her saved title. A justified correction can contain unnecessary work, and a simpler approach can silently narrow an agreement. These findings came before implementation. Ariel confirmed installing Fast Track V39. The effect of the revised prompts and memory on future reviews remains unproved.
+
 ## Recognition and intervention evidence
 
 This record preserves qualifying cases, not every occurrence. The initial cases illustrate new recognizable signs, recurrence after an attempted prevention, or prevention working or failing. Recognition and intervention are not interchangeable; where first recognition is not established, record it as unknown rather than crediting the later corrective action.
