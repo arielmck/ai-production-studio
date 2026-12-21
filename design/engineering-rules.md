@@ -44,7 +44,13 @@ Read complete decision-changing passages at the first relevant decision, using b
 
 **Scope in brief:** Begin every proposed and agreed scope with one or two plain-English sentences describing what we want to achieve, who will use it and when, why it matters and what we must get right. Include an example where helpful. Leave the steps to the full scope. Keep it current, and use it whenever someone asks what we're working on.
 
-With or without a chart, keep the scope in the existing result description and update it only when it changes. A **Proposed scope** is a draft that exposes assumptions while they are easy to correct. In both proposed and agreed scopes, state the purpose, desired final outcome and numbered success measures. Identify what is included now and later. Make exclusions explicit, especially where someone could reasonably expect the work to be included. Separate settled decisions from what is still open and say who resolves each question. For working software, preserve all other behavior and record any agreed exceptions with the settled decisions.
+With or without a chart, keep the scope in the existing result description and update it only when it changes.
+
+A **Proposed scope** lets Ariel and the agents check that they mean the same thing by success before choosing how to achieve it. Make explicit any assumptions or other details that Ariel or an agent who was not in the discussion could reasonably misunderstand or overlook in a way that would change the work or how its result is judged, and leave out the rest. Rely on an existing authoritative source only when it clearly applies to this work and reliably reaches readers when needed. Keep Ariel’s decisions in her words and identify what agents add.
+
+In both proposed and agreed scopes, state the purpose, desired final outcome and numbered success measures. Identify what is included now and later. Make exclusions explicit, especially where someone could reasonably expect the work to be included. Separate settled decisions from what is still open and say who resolves each question. For working software, preserve all other behavior and record any agreed exceptions with the settled decisions.
+
+**Could we meet every success measure and still miss the purpose?**
 
 Match precision to the work. Combine points in brief prose for small changes. Use exact criteria where necessary and informed judgment elsewhere. Leave room for a better solution. Check for growth and missed reuse before plans or questions assume a change. Describe the simplest change and what working code or ideas it reuses in the solution proposal.
 
