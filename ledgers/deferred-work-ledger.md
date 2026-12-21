@@ -62,6 +62,8 @@ Explore ACAP-005. What can an agent help someone discover about changing interes
 
 Ariel chose the Fast Track §§4–5 trial on December 18, 2026. She expects to need it for at least a couple of months. Activate only at her request.
 
+December 20, 2026 — Keep the issue chart for now. Reassess whether it is worth the effort after using it for a while and whenever OpenAI releases a new ChatGPT model.
+
 Without the chart, would every issue and decision, including rejected work, survive revision? Who caught what, and when? Separate the chart’s contribution from independent searches and an equally careful second look.
 
 Assess the one-time design effort separately. In ordinary use, did clearer decisions, less rereading and fewer avoidable questions or corrections for Ariel justify the effort of building, updating and reviewing each chart, even when it revealed no new defect?
