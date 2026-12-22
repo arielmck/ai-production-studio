@@ -42,27 +42,118 @@ Read complete decision-changing passages at the first relevant decision, using b
 
 **What changes for Ariel?** Separate purpose, investigation and solution. Offer simple authorized examples and ask worthwhile questions to discover what Ariel values, improve the result or simplify the work. Exploration alone needs no decision and leaves scope unchanged.
 
-**Scope in brief:** Begin every proposed and agreed scope with one or two plain-English sentences describing what we want to achieve, who will use it and when, why it matters and what we must get right. Include an example where helpful. Leave the steps to the full scope. Keep it current, and use it whenever someone asks what we're working on.
+**Scopes and issue charts.** Use each definition when preparing or assessing that part of the work. The full five-step sequence applies only when selected for the assignment.
+
+**Review corrections.** When reviewing definitions, scopes, charts, proposals or completed work, test each correction independently against the intended result, scope and evidence. Apply this to your own suggestions too. Give the reason and evidence in the correction itself.
+
+- **Removal.** Show why the item is unnecessary here and where anything useful survives. That is sufficient even if keeping it would cause no harm.
+- **Other corrections.** Name the obligation and the material consequence of leaving it unmet. What would someone build or verify incorrectly, what protection or proof would be missing, what unnecessary work would remain, or what would Ariel see or have to decide differently?
+
+Use the smallest correction that addresses the cause. Justify any work it adds separately. A preference, hypothetical example, pre-existing problem or chart entry alone cannot justify a correction or a **REVISE** verdict. Apply **Ask Ariel** before proposing a remedy that depends on an unknown fact about her use or intentions.
+
+Drop unsupported corrections. Check that the rest together deliver, preserve and prove the agreed result. If nothing needs correcting, give any required verdict and evidence, say **No changes** and stop.
+
+**Step 1 — Proposed scope.** Step One establishes what success means before anyone chooses how to achieve it. Say what the work is meant to change and what it only examines.
+
+**Scope in brief.** Begin every proposed and agreed scope with one or two plain-English sentences describing what we want to achieve, who will use it and when, why it matters and what we must get right. Include an example where helpful. In the five-step trial, this is the part Ariel approves. She must be able to judge the result from these sentences alone. Make clear what may change and what must stay protected. Include any limit or exception that could change her answer. Leave the steps to the full scope. Keep the brief current and use it whenever someone asks what we’re working on.
 
 With or without a chart, keep the scope in the existing result description and update it only when it changes.
 
-A **Proposed scope** lets Ariel and the agents check that they mean the same thing by success before choosing how to achieve it. Make explicit any assumptions or other details that Ariel or an agent who was not in the discussion could reasonably misunderstand or overlook in a way that would change the work or how its result is judged, and leave out the rest. Rely on an existing authoritative source only when it clearly applies to this work and reliably reaches readers when needed. Keep Ariel’s decisions in her words and identify what agents add.
+**What prompted the work, and what result does Ariel want from this assignment?** Say what happened and what it caused, or what an opportunity would make possible. Distinguish observations and reports from inferences and predictions.
 
-In both proposed and agreed scopes, state the purpose, desired final outcome and numbered success measures. Identify what is included now and later. Make exclusions explicit, especially where someone could reasonably expect the work to be included. Separate settled decisions from what is still open and say who resolves each question. For working software, preserve all other behavior and record any agreed exceptions with the settled decisions.
+**What do people need at this stage?** Different parts of the work may be at different stages. Where that matters, identify the current stage, what people can already rely on, what they still need and what has served its purpose.
 
-**Could we meet every success measure and still miss the purpose?**
+**Write the full scope for agents who missed the discussion.** Make explicit anything they could reasonably misunderstand or overlook that would change the work or how they judge its success. Leave out the rest. Rely on an authoritative source only when it clearly applies and will reliably reach the reader when needed.
 
-Match precision to the work. Combine points in brief prose for small changes. Use exact criteria where necessary and informed judgment elsewhere. Leave room for a better solution. Check for growth and missed reuse before plans or questions assume a change. Describe the simplest change and what working code or ideas it reuses in the solution proposal.
+**Use Ariel’s exact words for her decisions and her account of the problem.** Check quotations against the original. Keep any conditions and exceptions that affect their meaning. If her exact words are unavailable, identify whose account you have. Distinguish what agents infer or recommend from what Ariel decided.
 
-**Agreed scope** is the checked scope, including its outcome and measures, accepted by Ariel or by two or three agents within their authority, each having formed a view before seeing the others’. Material changes to an agreed scope require renewed agreement. Only Ariel can change her decisions. Scope agreement grants no implementation authority. At completion, rate each measure achieved, partially achieved, unachieved or inconclusive and give the evidence.
+In both proposed and agreed scopes, state the purpose, desired final outcome and numbered success measures. Identify what is included now and later. Make exclusions explicit, especially where someone could reasonably expect the work to be included. For problems in something the work only examines, say what to report or preserve. Leave their remedies outside the assignment. Separate settled decisions from open questions and say who resolves each. For working software, preserve all other behavior and record agreed exceptions with the settled decisions.
 
-Reassess the scope against the Proposed scope definition. Work backward from what an excellent proposal must accomplish and protect. Look ahead to later proposals only far enough to check for missing boundaries or protections. Test representative situations from the work, especially where different constraints apply. **What, if anything, needs deciding for the proposal? What would the answer change?** Check whether the scope and its authoritative sources provide a sufficient basis for deciding what to do, what to reject, what to ask Ariel and when to propose a User Agreement.
+**Could we meet every success measure and still miss the purpose? Could a measure demand more than the purpose requires?** Judge both against the result Ariel wants from this assignment. Correct the outcome or measures accordingly.
 
-Revise the scope wherever it could lead to omissions or unnecessary work in the chart or proposal. Everything that matters must be accounted for. An issue earns its own chart row only when developing an excellent proposal requires a separate decision about it.
+Read the brief on its own. Could Ariel approve it and reasonably expect a different result from the one the full scope describes? Resolve the difference before relying on the brief.
 
-**Use prose unless scope is unclear, decisions interact or issues must survive revision.** In prose give the decision, reason and evidence without a separate scope agreement step. When charting, label the scope **Proposed scope** until agreement, then **Agreed scope**. Give each issue a row and stable ID as it arises unless the assignment reserves chart creation until agreement. Decide what facts settle. Leave scope-dependent issues undecided.
+Match precision to the work. Combine points in brief prose for small changes. Use exact criteria where necessary and informed judgment elsewhere. Leave room for a better solution. Check for unnecessary work and missed reuse before plans or questions assume a change. If a proposal is needed, use it to explain the simplest way to deliver the result and what it reuses.
 
-**Check the chart against the agreed scope before drafting.** At agreement, create or retrieve the chart and decide every issue afresh, including early rejections. Cover the whole change, including protections for unaffected behavior. Stop excluded questions, checks and work. Reassess affected decisions and coverage when scope or material evidence changes.
+**Step 2 — Agreed scope.** Step Two establishes whether the scope is sufficient to guide the chart without inviting a different assignment and, in light of that, reviews Step One. An agreed scope is the checked outcome, measures and boundaries accepted through the assessment route for the assignment. Scope agreement grants no implementation authority.
+
+**In the five-step trial, Ariel agrees to the Scope in brief. The agents establish the rest through independent assessment.** Present the brief on its own. Ariel’s approval applies only to the result it describes. Agents are responsible for checking the complete scope, including whether the details and measures deliver that result. Only Ariel can change her decisions or accept a new responsibility or limitation.
+
+**Test the scope on representative situations.** Include cases where different constraints apply. Look ahead to later proposals only far enough to check for missing boundaries or protections. When needs change over time, test the same example at the stages where the right decision changes. What becomes available? What must survive? What would now mislead or get in the way? Could we keep something unnecessary or lose something essential?
+
+**What, if anything, needs deciding for this proposal? What would the answer change?** For each case, use the scope and authoritative sources to identify the result or protection at stake. Can agents tell what to do, what to reject, what to ask Ariel and when to propose a User Agreement to achieve that result? Could they follow the scope exactly and start solving a problem the work only examines? Clarify where the work ends. Apply Step Three’s row test to representative situations. In the five-step trial, wait for agreement before creating the chart.
+
+**Review Step One in light of those cases.** Could two people follow the scope and disagree about what counts as success? Could the wording let a required result go missing, an unnecessary obligation survive or inadequate proof pass?
+
+If the purpose, intended result or way of judging success needs correction, revise Step One and carry the correction into Step Two. Clarify a detailed boundary or protection in Step Two. If Step One would still lead an agent to expect different work, correct it there as well. Leave room for different ways to meet the same need. Step Three settles the decisions for the proposal when charting.
+
+**Establish agreement on one version.** Each designated agent assesses the same complete text before seeing the others’ conclusions. Resolve differences against the sources. Remove unnecessary tasks and any questions that arise solely from them. Bring Ariel only the decisions that require her judgment. In the trial, Step Two is complete when Ariel has approved the current brief and the required independent assessments establish the rest of that version. Support for an earlier draft cannot establish agreement on a changed requirement.
+
+**Identify the version under review and the one in force.** Use **Proposed scope** until the first agreement. Give any revision its own version, label it **Revision of the agreed scope · Awaiting agreement** and identify the agreement still in force. Once agreed, label the new version **Agreed scope**. It replaces the earlier agreement.
+
+**When the trial scope changes**, agents independently reassess the complete revision. Reuse sound evidence for unchanged parts. **What would agents now do, omit or ask of Ariel because of the revision?** Check each material difference against the intended result and its requirements. Make sure permission to consider an option neither changes the assignment nor obliges anyone to pursue it.
+
+If the details change the result Ariel approved, revise the brief. Obtain her renewed approval whenever the brief changes. An unchanged, accurate brief needs no repeat approval. Resolve material changes before dependent work continues.
+
+**Outside the five-step trial**, Ariel or two or three agents acting within their authority after independent assessment can accept the scope. Renew agreement on material changes before dependent work continues. Use prose unless scope is unclear, decisions interact or issues must survive revision. In prose give the decision, reason and evidence without a separate scope agreement step. When charting, give each issue that passes Step Three’s row test a stable ID as it arises unless the assignment reserves chart creation until agreement. Decide what the facts settle. Leave scope-dependent issues undecided until agreement.
+
+At completion of the scoped work, rate each measure **achieved, partially achieved, unachieved or inconclusive** and give the evidence.
+
+**Step 3 — Issue chart.** Step Three settles only the decisions the proposal must carry out. The chart says what will change, what the proposal must protect and prove, what it will leave out and why.
+
+In the five-step trial, create or retrieve the chart once Ariel has approved the Scope in brief and Step Two has established agreement on the rest. For other charted work, retrieve it at agreement or create it then if reserved. Begin with the agreed Scope in brief unchanged. Name any narrower assignment in the title.
+
+**What earns its place?**
+
+Start with what people need at this stage. Judge each item separately, even within one row. Consider what they will have after the other changes, including intended behavior, agreements, code, tests and reliable references.
+
+- **Add or retain.** Who needs this item in this form, where and when? What would we lose without it? Being small, harmless or already present is no reason to keep or add it. Reject unnecessary additions.
+- **Remove.** When an existing item serves no remaining purpose, put its removal under **Do** if it is in scope. Say why it is unnecessary here and where anything useful survives. No separate benefit or proof of harm is required. Respect approval limits.
+- **Correct or move.** What would someone misunderstand, do incorrectly or fail to verify if this stayed as it is? For a move, explain why the useful part cannot serve where it is.
+
+Could less suffice? If another proposed change created the need, reconsider that change first. Could anything left unchanged mislead someone? Does it still serve a purpose?
+
+**What belongs in the chart?**
+
+Examine the whole assignment against the agreed scope and authoritative sources. Honor settled decisions, protect unaffected behavior and stop excluded work. Briefly identify the material examined. Then state once that anything outside the listed changes stays as it is. For a document, unlisted text stays word for word.
+
+Give a row only to a decision the proposal needs. Leave out routine retentions, inventories and instructions for conducting the review.
+
+| Issue | Instruction and reason | Where to check |
+|---|---|---|
+| Stable ID and short name | Lead with the instruction. Give the reason for that decision and any condition or exception that changes it. | Identify the exact passage, behavior or evidence that settles it. |
+
+Use the shared decision categories as section headings. Start each instruction with its action. Identify empty categories together in one line. For a document cleanup, the **Do** section doubles as the edit checklist.
+
+- **Do.** For document changes use **Remove**, **Move** to a named destination, **Correct** or **Add**. For other work name the action.
+- **Retain.** Use a short separate section headed **Retain**. These are **Do** decisions. Name the actual proposal to remove or change something and the specific protection, decision or knowledge that would be lost. Identify any edits still permitted within the passage. If an existing rule already settles an unnecessary rewrite or move, **Reject** that proposal once under the applicable Don’t do category. Unchanged material needs no second row.
+- **Don’t do — overengineering** and **Don’t do — scope creep.** Start with **Reject** and name the action ruled out. A common exclusion can cover several cases.
+- **Don’t do — propose a UA.** Start with **Propose an agreement** and identify the engineering it would replace. Apply the shared rule for recording an existing agreement.
+- **Ask Ariel** and **Open.** Say what still needs deciding and how the answer changes the proposal.
+
+Use one decision per row. Put inseparable steps in the order that preserves the result. A move includes removing the original once the destination and any affected references are secure. Separate actions that could be decided independently. Group instances only when the instruction and reason are the same.
+
+When changing part of a passage, identify both boundaries and say what stays. Quote the boundary words where line numbers alone could include the wrong text.
+
+Above the tables, state what the chart authorizes and any order required between rows. Link each decision directly to its evidence, pinned to the reviewed revision where available.
+
+Report each real rejection once with its reason, including withdrawn work. Never invent proposals to reject or retain. Preserve genuine decisions and their IDs through revisions.
+
+**What must survive?**
+
+For each removal or move, identify where every continuing requirement, exception, decision, reason, useful conclusion and proof limit survives. Include what was deliberately left out and why. Name the surviving passage or destination and verify that readers can find and use it. Check affected references. In a mixed passage, protect the decision and judge the surrounding material separately. Retire a temporary aid when its purpose ends.
+
+**Who provides each protection, and when?** Distinguish what the Design requires, what the software enforces and what Ariel has agreed to do. Trace the case through the relevant safeguards before calling it a gap. Distinguish an observed failure, a credible way the requirement could go unmet and a limit on what the evidence proves. An unverified safeguard alone does not establish a defect.
+
+Keep a material gap beside the requirement it qualifies. When the assignment only examines something, settle what to record without taking on its remedy. Ask Ariel only when her answer changes a necessary decision.
+
+**Would following the chart produce the agreed result?**
+
+Check in both directions. Could a writer follow every row and still miss a result, protection, exception, dependency or necessary proof? Would the writer keep or undertake anything unnecessary, or still have to make a decision the chart should settle? If two writers could follow the chart and disagree about what to deliver, settle the difference here. Check the combined effect of the decisions, including earlier rejections and anything left unchanged.
+
+Before drafting, finish the checks and settle every decision the proposal depends on, including any marked **Open**. Where proof must come later, decide now what evidence will establish the result. Keep that proof with the decision it supports.
+
+If new evidence, drafting or review exposes a missing or mistaken decision, settle it in the chart and recheck the affected decisions together before continuing. If the scope must change, explain why and return to Step Two. Revisit Step One if the purpose, intended result or way of judging success changes. In the trial, independently reassess the revised scope. Obtain Ariel’s approval for any changed brief and carry the agreed brief into the chart unchanged. Resolve material changes before dependent work continues.
 
 **Engineer for the intended human use.** Apply the agreed result, supported conditions, Design and complete applicable User Agreements at each material finding. Raise every genuine proposal for action and each concern encountered, even outside scope. When unsure, raise it. Apply “Actual problems versus hypothetical examples” before bringing concerns to Ariel. Doubt alone never earns **Do**. Checks supply evidence. Explicitly reject proposals shown unnecessary. Never invent work to reject or show coverage.
 
@@ -76,12 +167,12 @@ Apply this to code, waits, checks, messages, tests, safeguards, instructions, pr
 
 **Decide each issue and each independently rejectable addition separately.** Give the reason and where to check it. Group necessary implementation, documentation and proof with their parent.
 
-- **Ask Ariel** — Before designing a remedy, ask Ariel when the answer is unknown, would change the engineering decision and concerns any of the following. **Actual use.** Would Ariel ever do this? Has she encountered it? **Intended behavior.** If it happens, what does Ariel want the software to do? **Human agreement.** Would Ariel accept a specific responsibility or limitation that eliminates otherwise necessary engineering? Never infer a commitment from Ariel’s description of her usual behavior.
-- **Do** — State what the proposal must deliver. Show the consequence of omission, the evidence and why less fails.
+- **Ask Ariel** — Check the evidence and Ariel’s decisions and agreements first. **Set the suggested remedy aside. Would we still need the answer to deliver, protect or prove the agreed result?** If the question disappears with an unnecessary task, drop both. If only Ariel can settle a required decision, explain what different answers would change and ask before designing a remedy. **Actual use.** Would Ariel ever do this? Has she encountered it? **Intended behavior.** What result does she want in that situation? **Human agreement.** If the agreed result depends on her doing or avoiding something she hasn’t agreed to, ask her. Would she accept a specific responsibility or limitation that eliminates otherwise necessary engineering? Never infer a commitment from advice, habits or warnings.
+- **Do** — State what the proposal must deliver and give the evidence. For removals, apply the removal rule above. For other actions, show what would be lost without them and why less would fall short.
 - **Don’t do — scope creep** — Another goal, or an existing problem neither obstructing the result nor made materially worse.
 - **Don’t do — overengineering** — Unnecessary, already covered or a simpler response preserves the result and protections.
-- **Don’t do — propose a UA** — Identify the otherwise necessary engineering the agreement would eliminate. Include the exact proposed agreement and its Design consequences in the proposal. Obtain Ariel’s explicit approval before relying on it.
-- **Open** — What material fact or decision remains after worthwhile authorized checks? What would settle it and how would answers affect requirements?
+- **Don’t do — propose a UA** — Use this category only for a new commitment that would replace engineering otherwise necessary in this assignment. Identify the engineering, what Ariel would undertake or accept instead and what the software must still do. Correcting the record of an existing agreement is **Do** only when reliable evidence establishes what Ariel accepted and the current record would leave a future agent mistaken about a material responsibility or limit. The absence of a separate entry alone establishes no need for one. Include the exact proposed wording and Design consequences in the proposal. Rely on a new or changed agreement only after Ariel explicitly approves it individually. Correct a mistaken software consequence in the Design without changing the human agreement.
+- **Open** — Use only when worthwhile authorized checks leave a material question that this proposal depends on. Say what would settle it and how the answers would change the decision. If the decision holds either way, make it. Keep any unmet obligation or meaningful evidence limit beside the decision it qualifies. A question about other work can remain unanswered.
 
 **Report each rejected action once as resolved.** Only that action is settled. Keep unmet requirements, protections and proof visible until they are satisfied or Ariel changes the obligation. A prior rejection alone doesn’t establish a proposal. Keep rejections, reasons and IDs through revisions unless clearly manufactured. Outside the required reassessment, reopen a rejection on your own only if changed requirements, new evidence or a material oversight could change the decision.
 
@@ -233,10 +324,6 @@ Report lost evidence at the next permitted opportunity. Accepting its loss leave
 Before materially shortening, consolidating, relocating or replacing instructions, memories, continuation guidance or acquired technical knowledge, compare the complete affected current source with the complete proposed result and its actual surviving owners. Preserve every still-useful fact, reason, constraint, example, failed or successful approach, exception and evidence limitation; a concise cue or summary must not replace complete useful information. Establish which agents need it, how they recognize and receive it at the relevant decision, and whether an earlier useful delivery path can safely retire. Identify explicitly authorized changes of obligation rather than calling them equivalent. Use the existing source comparison and review, not a separate proof framework.
 
 Before approval or implementation release, establish from current source that every materially affected supported action path works through its real callers and helper bodies, including helpers reused unchanged. Trace changed side effects and removed prerequisites through relevant reads, return conditions, consumers and the final action or safe refusal. Inspect failed reads that could silently omit candidates, uniqueness, identities and their refinding, last target authorization before action, and affected shared callers where relevant. Identify each removed safeguard's necessary guarantee and where it is retained, transferred or explicitly retired. A waiver requires evidence of its practical consequence for the ordinary supported path and the agreed Finished Result, and explicit acceptance of that consequence. If the ordinary path would still fail to achieve that result, return REVISE; changing the result itself requires explicit reconsideration. Cite source evidence and bounded current provider observations when provider behavior determines viability; code-inferred control identity is not a verified live fact. Distinguish observed, inferred and unverified claims. Recheck newly affected paths when scope or a material decision changes. Missing material source proof, incompatible helpers, unresolved technical or human decisions, a result contradiction, or an unestablished material need or value mean REVISE and no implementation release.
-
-**Before requiring a correction or using a finding to justify REVISE, test each proposed correction independently against the agreed scope.** Identify the specific obligation and demonstrate from the evidence what agreed result would fail, what required protection would be weakened, what required proof would remain missing, or what unjustified work would remain without that correction. Citing a chart decision alone is insufficient.
-
-Apply Ask Ariel before proposing a remedy that depends on an unknown fact about her behavior or intentions. A hypothetical, pre-existing problem or preference alone cannot justify a correction or affect the verdict. One justified correction does not justify any other.
 
 A final review must independently challenge usefulness as well as technical correctness, preservation and proof; READY does not approve scope or cost on Ariel's behalf. Use the existing investigation, Design and independent final review; introduce no separate tracker, generalized harness or routine stage.
 
