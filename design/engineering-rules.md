@@ -109,7 +109,7 @@ Start with what people need at this stage. Judge each item separately, even with
 
 - **Add or retain.** Who needs this item in this form, where and when? Say what they would lose without it. For each **Add**, use **Why here** to name the closest existing source and explain why its content or the route to it falls short. If none covers the need, say where you checked. Being small, harmless or already present is no reason to keep or add it. Reject unnecessary additions.
 - **Remove.** When an existing item serves no remaining purpose, put its removal under **Do** if it is in scope. Say why it is unnecessary here and where anything useful survives. No separate benefit or proof of harm is required. Respect approval limits.
-- **Correct or move.** Identify what is wrong, missing or misplaced. Say what mistake, misunderstanding, unnecessary work or missed verification would remain after the other edits. For a move, explain why the useful part cannot serve where it is.
+- **Correct or move.** Identify what is inaccurate, misleading or misplaced. Say what mistake, misunderstanding, unnecessary work or missed verification would remain after the other edits. For a move, explain why the useful part cannot serve where it is.
 
 Could less suffice? If another proposed change created the need, reconsider that change first. Could anything left unchanged mislead someone? Does it still serve a purpose?
 
@@ -131,25 +131,27 @@ Use the shared decision categories as section headings. Start each instruction w
 - **Don’t do — propose a UA.** Start with **Propose an agreement** and identify the engineering it would replace. Apply the shared rule for recording an existing agreement.
 - **Ask Ariel** and **Open.** Say what still needs deciding and how the answer changes the proposal.
 
-Use one decision per row. Put inseparable steps in the order that preserves the result. A move includes removing the original once the destination and any affected references are secure. Separate actions that could be decided independently, including additions within corrections. Group instances only when the instruction and reason are the same.
+Use one decision per row. Put inseparable steps in the order that preserves the result. A move includes removing the original once the destination and any affected references are secure. Separate actions that could be decided independently, even within one passage. Group instances only when the instruction and reason are the same.
 
-For each document edit, name the exact passage or insertion point. Specify what to remove, change, move or add and what stays within the affected passage. For partial edits, identify both boundaries. Quote boundary words where line numbers alone could include the wrong text. For corrections, state the replacement meaning. Give exact wording where meaning depends on it or a literal is required. Otherwise leave the phrasing to the writer.
+For each document edit, name the exact passage or insertion point. Specify what to remove, change, move or add and what stays within the affected passage. For partial edits, identify both boundaries. Quote boundary words where line numbers alone could include the wrong text. For a correction, identify the smallest span that needs changing and state its replacement meaning. Keep the surrounding wording unchanged. Rewrite a whole passage only when targeted edits cannot correct it, and say why. New information requires a separate **Add** row with **Why here** unless it is necessary to correct the identified error or misleading implication. Give exact wording where meaning depends on it or a literal is required. Otherwise leave the phrasing to the writer.
 
 Above the tables, state what the chart authorizes and any order required between rows. For document work, list **Files to change**. Justify any beyond the named targets by citing the agreed scope or identifying what these edits would break. Link each decision directly to its evidence, pinned to the reviewed revision where available.
 
-For **Reject** and **Retain**, use **Proposed in** to identify who proposed the action and where. Report each real rejection once with its reason, including withdrawn work. Never invent proposals to reject or retain. Preserve genuine decisions and their IDs through revisions.
+For **Reject** and **Retain**, use **Proposed in** to identify who proposed the action for this work and where. Report each real rejection once with its reason, including withdrawn work. Never invent proposals to reject or retain. Preserve genuine decisions and their IDs through revisions.
 
 **What must survive?**
 
 Read each affected original passage. Compare what the listed edits take out with what would remain. For each removal or move, identify where every continuing requirement, exception, decision, reason, useful conclusion and proof limit survives. Include what was deliberately left out and why. Name the surviving passage or destination and verify that readers can find and use it. Check affected references. In a mixed passage, protect the decision and judge the surrounding material separately. Retire a temporary aid when its purpose ends.
 
-**Who provides each protection, and when?** Distinguish what the Design requires, what the software enforces and what Ariel has agreed to do. Before relying on a protection or reporting a gap, trace each materially different path to the safeguard it actually uses. Can it detect the triggering condition wherever it arises? Distinguish an observed failure, a credible way the requirement could go unmet and a limit on what the evidence proves. An unverified safeguard alone does not establish a defect.
+**Who provides each protection, and when?** Distinguish what the Design requires, what the software enforces and what Ariel has agreed to do. Before relying on a protection or reporting a gap, trace each materially different path to the safeguard it actually uses. Can it detect the triggering condition wherever it arises? If a check can fail, follow both a negative result and a failed check through to the action taken. Distinguish an observed failure, a credible way the requirement could go unmet and a limit on what the evidence proves. An unverified safeguard alone does not establish a defect.
 
 Keep a material gap beside the requirement it qualifies. When the assignment only examines something, settle what to record without taking on its remedy. Ask Ariel only when her answer changes a necessary decision.
 
 **Would following the chart produce the agreed result?**
 
-Check in both directions. Trace each action to its reason, evidence and scope. Could a writer follow every row and still miss a result, protection, exception, dependency or necessary proof? Would the writer keep or undertake anything unnecessary, or still have to make a decision the chart should settle? If two writers could follow the chart and disagree about what to deliver, settle the difference here. Check the combined effect of the decisions, including earlier rejections and anything left unchanged.
+**Before returning the chart, check each row against the tests above.** Apply the row to the original with the other decisions in place. Compare the result with and without the row. What would the writer deliver, protect, exclude or prove differently? Trace each action to its reason, evidence and agreed scope. Correct or remove unsupported instructions. Preserve genuine rejections and their IDs.
+
+**Check the whole result in both directions.** Could a writer follow every row and still miss a result, protection, exception, dependency or necessary proof? Would the writer keep or undertake anything unnecessary, or still have to make a decision the chart should settle? If two writers could follow the chart and disagree about what to deliver, settle the difference here. Check the combined effect of the decisions, including earlier rejections and anything left unchanged.
 
 Before drafting, finish the checks and settle every decision the proposal depends on, including any marked **Open**. Where proof must come later, decide now what evidence will establish the result. Keep that proof with the decision it supports.
 
